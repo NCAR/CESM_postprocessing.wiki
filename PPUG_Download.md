@@ -9,13 +9,14 @@ Users should download the most current trunk tag.
 
 For example:
 
-  svn co https://svn-ccsm-models.cgd.ucar.edu/postprocessing/trunk_tags/postprocessing_20160617 [POSTPROCESS_PATH]
-  cd [POSTPROCESS_PATH]
-  ./create_python_env -help
+    svn co https://svn-ccsm-models.cgd.ucar.edu/postprocessing/trunk_tags/postprocessing_20160617 [POSTPROCESS_PATH]
+    cd [POSTPROCESS_PATH]
+    ./create_python_env -help
 
 will return:
 
 ::
+
 SYNOPSIS
      create_python_env [options]
 
