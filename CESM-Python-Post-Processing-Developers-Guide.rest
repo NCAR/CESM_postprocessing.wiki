@@ -8,6 +8,6 @@ CESM Python Post Processing Developers Guide
 Contents:
 ---------
 
-`Adding new diagnostics <PPDG_Add_Diags>_`
+`Adding new diagnostics <PPDG_Add_Diags>`_
 
-`Porting CESM post processing to a new machine <PPDG_Port>_`
+`Porting CESM post processing to a new machine <PPDG_Port>`_
