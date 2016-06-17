@@ -1,0 +1,5 @@
+Setting up the Python virtualenv using create_python_env
+========================================================
+
+The first step in running the CESM post processing code is to setup the virtual environment. This is a **one-time setup step** required with each download of the CESM post processing code. 
+
