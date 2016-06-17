@@ -4,3 +4,15 @@ CESM Python Post Processing Users Guide
 :Authors: 
     NCAR - CESM Software Engineering Group
 :Version: 0.1.0
+
+Contents:
+---------
+- Introduction
+- System requirements and dependencies
+- Downloading the code
+- Setting up the python virtualenv using create_python_env
+- Setting up a post processing case files using create_postprocess
+- Customizing post processing settings using pp_config
+- Running post processing scripts
+- Debugging problems
+- Specific notes for different component types
