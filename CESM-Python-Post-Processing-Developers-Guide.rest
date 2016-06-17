@@ -1,0 +1,13 @@
+CESM Python Post Processing Developers Guide
+============================================
+
+:Authors: 
+    NCAR - CESM Software Engineering Group
+:Version: 0.1.0
+
+Contents:
+---------
+
+`Adding new diagnostics <PPDG_Add_Diags>_`
+
+`Porting CESM post processing to a new machine <PPDG_Port>_`
