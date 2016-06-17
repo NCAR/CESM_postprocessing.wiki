@@ -18,6 +18,7 @@ will return:
 ::
 
 SYNOPSIS
+
      create_python_env [options]
 
      This script sets up the python virtual environment (env) for a given supported machine.
@@ -31,6 +32,7 @@ SYNOPSIS
      - deactivate env
 
 OPTIONS
+
      -cimeroot       specify the CESM / CIME root directory
      -machine        specify a CESM supported machine name.
      -help           Print this help message and exit
