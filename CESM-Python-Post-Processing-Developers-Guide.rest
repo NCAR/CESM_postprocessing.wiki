@@ -1,4 +1,4 @@
-CESM Python Post Processing Developers Guide
+CESM Python Post Processing Developer's Guide
 ============================================
 
 :Authors: 
