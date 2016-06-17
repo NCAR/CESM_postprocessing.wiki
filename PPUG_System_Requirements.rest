@@ -2,7 +2,7 @@ CESM Post Processing System Requirements
 ========================================
 The CESM post processing code requires a number of custom modules, which are included in the distribution download, and some standard packages from the python community that may require system administration privileges to install.
 
-External components included with the distribution
+External Components included with the Distribution
 --------------------------------------------------
 - pyReshaper (github)
 - pyAverager (gitbub)
