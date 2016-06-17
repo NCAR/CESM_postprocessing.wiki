@@ -19,8 +19,14 @@ Contents:
 
 `Customizing post processing settings using pp_config <PPUG_pp_config>`_
 
-`Running post processing scripts <PPUG_running>`_
+`Running post processing script to convert history time-slice data to variable time-series files <PPUG_running_timeseries>`_
 
-`Debugging problems <PPUG_Debug>`_
+`Running post processing scripts to create climatology and average files <PPUG_running_averager>`_
 
-`Specific notes for different component types <PPUG_Specific_Notes>`_
+`Running post processing scripts to create diagnostics plots <PPUG_running_diagnostics>`_
+
+`Running post processing scripts to create CMOR compliant data files for CMIP6 <PPUG_running_conform>`_
+
+`Debugging and Troubleshooting <PPUG_Debug>`_
+
+`Specific notes for different model component types <PPUG_Specific_Notes>`_
