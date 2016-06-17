@@ -40,7 +40,7 @@ The list may not be complete, and some of these may be Yellowstone-specific. Pur
 
 3. All the usual modules for loading the appropriate dependencies (libraries) should be used, however often times the python building process does not pick the right ones, or anything at all. Each python package has its own way to specify the dependencies, like --with-such-and-such=/path/to/such/and/such (which can be passed to setup.py from pip install with something like:
 
-pip install --install-option=”--with-such-and-such=/path/to/such/and/such”
+    pip install --install-option=”--with-such-and-such=/path/to/such/and/such”
 
 4. Items 2 and 3 above taken together should cover the need for MPI (probably relevant only for mpi4py, which does not happen to have any of these difficulties, at least when compiled with gnu/4.8.2)
 
@@ -52,9 +52,9 @@ To properly create the RPATH into binaries, one could use some link options, whi
 
 Fortunately, RPATH can also changed after the linking stage, by editing the binary file. An useful tool to examining and modify RPATH of binaries is patchelf, installed in Yellowstone under /glade/apps/opt/usr/bin/patchelf. The options useful in this context are:
 
-patchelf --print-rpath <filename>
+    patchelf --print-rpath <filename>
 
-patchelf --set-rpath <path> <filename>
+    patchelf --set-rpath <path> <filename>
 
 (note that the latter sets the path, does not append a directory to it, so one must use the former, append to its output and only then use the latter).
 
