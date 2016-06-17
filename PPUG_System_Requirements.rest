@@ -1,14 +1,13 @@
 CESM Post Processing System Requirements
 ========================================
-The code base is currently maintained in Subversion at NCAR and requires CESM developer's access to download. 
-Eventually, all the code will be ported to Github and made available to the public. 
+The CESM post processing code requires a number of custom modules, which are included in the distribution download, and some standard packages from the python community that may require system administration privileges to install.
 
-External Components
--------------------
-- pyReshaper
-- pyAverager
-- ASAPPyTools
-- Diagnostics packages from Atmosphere, Land, Sea-Ice, and Ocean working groups
+External components included with the distribution
+--------------------------------------------------
+- pyReshaper (github)
+- pyAverager (gitbub)
+- ASAPPyTools (github)
+- Diagnostics packages from Atmosphere, Land, Sea-Ice, and Ocean working groups (NCAR CGD Subversion server)
 
 
 Required Standard Packages from the Python Community:
