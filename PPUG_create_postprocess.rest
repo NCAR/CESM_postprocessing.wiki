@@ -1,0 +1,2 @@
+Setting up the CESM post processing case root using create_postprocess
+======================================================================
