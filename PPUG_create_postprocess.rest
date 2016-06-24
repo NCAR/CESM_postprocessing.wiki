@@ -11,21 +11,22 @@ This step needs to be run for each unique CESM caseroot or CESM case DOUT_S_ROOT
 
 ::
 
-usage: create_postprocess [-h] [-backtrace] [-debug DEBUG] -caseroot CASEROOT
-                          [-cesmtag CESMTAG]
+    usage: create_postprocess [-h] [-backtrace] [-debug DEBUG] -caseroot CASEROOT [-cesmtag CESMTAG]
 
-Read the necessary XML files from the postprocessing configuration system and
-translate them into bash scripts for batch submission of postprocessing tasks.
-Runtime options can be set in the XML files in the caseroot.
+    Read the necessary XML files from the postprocessing configuration system and
+    translate them into bash scripts for batch submission of postprocessing tasks.
+    Runtime options can be set in the XML files in the caseroot.
 
-optional arguments:
-  -h, --help            show this help message and exit
-  -backtrace, --backtrace
-                        show exception backtraces as extra debugging output
-  -debug DEBUG, --debug DEBUG
-                        debugging verbosity level output: 0 = none, 1 =
-                        minimum, 2 = maximum. 0 is default
-  -caseroot CASEROOT, --caseroot CASEROOT
-                        fully quailfied path to case root directory
-  -cesmtag CESMTAG, --cesmtag CESMTAG
-                        CESM repository tag
+    optional arguments:
+      -h, --help                    show this help message and exit
+      -backtrace, --backtrace       show exception backtraces as extra debugging output
+      -debug DEBUG, --debug DEBUG   debugging verbosity level output: 0 = none, 1 = minimum, 2 = maximum. 0 is default
+      -caseroot CASEROOT, --caseroot CASEROOT   fully quailfied path to case root directory
+      -cesmtag CESMTAG, --cesmtag CESMTAG       CESM repository tag
+
+The **--caseroot** option is mandatory and must contain a fully qualified path location to an existing
+CESM caseroot or a new postprocessing caseroot which will be created.
+
+If an existing CESM caseroot exists, then all the postprocessing files are placed in a subdirectory called:
+
+    $CASEROOT/postprocess
