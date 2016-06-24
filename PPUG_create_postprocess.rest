@@ -35,7 +35,7 @@ If an existing CESM caseroot exists, then all the postprocessing files are place
 
 If this is a stand-alone postprocessing caseroot, then all the postprocessing files are placed at the top of the specified CASEROOT option path. The postprocessing caseroot environment variable is called PP_CASE_PATH.
 
-**create_postprocess** reads and parses all the XML definition files in the POSTPROCESS_PATH and creates and copies all  the case specific env_*.xml and batch submission script wrappers in the PP_CASE_PATH. 
+**create_postprocess** reads and parses all the XML definition files in the POSTPROCESS_PATH and creates and copies all  the case specific env_*.xml and batch submission script wrappers into PP_CASE_PATH. 
 
 All the env_*.xml files in the PP_CASE_PATH adhere to the following schema:
 
