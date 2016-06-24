@@ -7,6 +7,7 @@ case root either as a stand-alone case or as part of an existing CESM experiment
 This step needs to be run for each unique CESM caseroot or CESM case DOUT_S_ROOT data archive. 
 
     cd [POSTPROCESS_PATH]
+
     ./create_postprocess --help
 
 ::
