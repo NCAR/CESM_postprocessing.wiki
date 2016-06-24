@@ -1,9 +1,8 @@
-Configuring
-===========
+Customizing post processing settings using pp_config
+====================================================
 
-All the env_*.xml files in the PP_CASE_PATH adhere to the following schema:
-
-    <entry id="ID" value="VALUE">
+The PP_CASE_PATH created by the **create_postprocess** command contains all the necessary XML files
+and batch submission scripts to run the postprocessing tools. 
 
 The env_*.xml files include:
 
@@ -13,5 +12,17 @@ The env_*.xml files include:
 - env_diags_ice.xml
 - env_diags_lnd.xml
 - env_diags_ocn.xml
+
+The env_*.xml files in the PP_CASE_PATH, with the exception of env_timeseries.xml, adhere to the following schema:
+
+    <entry id="ID" value="VALUE"/>
+
+where each ID and VALUE pairs are used to define environment variables used by the postprocess wrapper scripts and
+their calls to the underlying NCL, python and perl scripts. 
+
+Every ID in the env_diags_*.xml file is proceeded by either ATMDIAG_, ICEDIAG_, LNDDIAG_ or OCNDIAG_. This constraint 
+ensures unique ID and VALUE pairs associated with each component. 
+
+
 
 The submission script wrappers contain batch submission stanza settings for the specific machine 
