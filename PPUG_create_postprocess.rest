@@ -18,9 +18,10 @@ This step needs to be run for each unique CESM caseroot or CESM case DOUT_S_ROOT
     Runtime options can be set in the XML files in the caseroot.
 
     optional arguments:
-      -h, --help                    show this help message and exit
-      -backtrace, --backtrace       show exception backtraces as extra debugging output
-      -debug DEBUG, --debug DEBUG   debugging verbosity level output: 0 = none, 1 = minimum, 2 = maximum. 0 is default
+      -h, --help                                show this help message and exit
+      -backtrace, --backtrace                   show exception backtraces as extra debugging output
+      -debug DEBUG, --debug DEBUG               debugging verbosity level output: 0 = none, 1 = minimum, 
+                                                2 = maximum. 0 is default
       -caseroot CASEROOT, --caseroot CASEROOT   fully quailfied path to case root directory
       -cesmtag CESMTAG, --cesmtag CESMTAG       CESM repository tag
 
