@@ -7,7 +7,7 @@ In the [POSTPROCESS_PATH] directory, run the following command:
 
     ./create_python_env -help
 
-will return:
+This returns:
 
 ::
 
