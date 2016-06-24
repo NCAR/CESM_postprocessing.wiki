@@ -1,0 +1,17 @@
+Configuring
+===========
+
+All the env_*.xml files in the PP_CASE_PATH adhere to the following schema:
+
+    <entry id="ID" value="VALUE">
+
+The env_*.xml files include:
+
+- env_postprocess.xml 
+- env_timeseries.xml
+- env_diags_atm.xml
+- env_diags_ice.xml
+- env_diags_lnd.xml
+- env_diags_ocn.xml
+
+The submission script wrappers contain batch submission stanza settings for the specific machine 
