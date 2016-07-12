@@ -33,5 +33,5 @@ This returns:
 
 The mandatory options **-cimeroot** points to the root directory of CIME and the **-machine** is the name of a supported machine.
 
-Running the create_python_env command creates the **cesm-env2** Python virtualenv directory. The post processing scripts that are created by the **create_postprocess** (TODO) command activate and deactivate the virtualenv as needed. The user is not required to modify their environment in order to run any of the post processing scripts. 
+Running the create_python_env command creates the **cesm-env2** Python virtualenv directory. The post processing scripts that are created by the **create_postprocess** command activate and deactivate the virtualenv as needed. The user is not required to modify their environment in order to run any of the post processing scripts. 
 
