@@ -38,7 +38,7 @@ The env_timeseries.xml file
 
 The env_timeseries.xml file adheres to a different XML schema. The env_timeseries.xml file defines the rules and settings
 for the history time slice to variable time series parallel python conversion tool which is called by the
-**timeseries** batch submission script. 
+`**timeseries** <PPUG_running_timeseries>`_ batch submission script. 
 
 The basic env_timeseries.xml XML schema is defined as follows:
 (TODO - add a single stanza)
@@ -50,13 +50,11 @@ the XML using xmllint as follows:
 
 (TODO - make sure config_timeseries.xsd is copied to the PP_CASE_PATH)
 
-
-
 The submission script wrappers
 ==============================
+Running the post processing scripts follows a logical step-by-step approach to generating the desired output data whether they are variable time series files, diagnostic plots, or CMOR compliant output files. The parallel python tools called by the wrapper scripts are modular in design.
 
-The submission script wrappers contain batch submission stanza settings associated with a supported machine.
-The submissing script wrappers include:
+The submission script wrappers contain batch submission stanza settings associated with machine that you are using. These wrapper scripts include:
 
 - timeseries
 - atm_averages
@@ -69,3 +67,7 @@ The submissing script wrappers include:
 - lnd_diagnostics
 - ocn_averages
 - ocn_diagnostics
+
+Depending on the queueing system of the machine, you will need to submit each individual script. For example, on yellowstone which uses LSF, you would submit that atm_averages wrapper script as follows:
+
+    >bsub < atm_averages
