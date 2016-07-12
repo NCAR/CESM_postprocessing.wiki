@@ -5,3 +5,9 @@ The CESM python post processing repository code integrates light-weight parallel
 by the NCAR CISL ASAP group and diagnostics plotting packages developed by the CESM Working Groups into 
 a common framework that can be used to post process CESM data.
 
+The post processing tools included in this repository follow a modular design where each tool 
+performs a single function in the CESM post processing workflow. The workflow options and 
+their corresponding functions are illustrated below:
+
+
+
