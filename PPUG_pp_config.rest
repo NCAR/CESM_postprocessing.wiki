@@ -1,8 +1,7 @@
 Customizing post processing settings
 ====================================
 
-The PP_CASE_PATH created by the **create_postprocess** command contains all the necessary XML files
-and batch submission scripts and some helper scripts to run the post processing tools. 
+The PP_CASE_PATH created by the **create_postprocess** command contains all the necessary XML files, batch submission scripts and some helper scripts to run the post processing tools. 
 
 The env_*.xml files in the PP_CASE_PATH, with the exception of env_timeseries.xml, adhere to the following entry tag schema:
 
@@ -32,10 +31,25 @@ XML using the following command:
 
 You can use the **pp_config** script to "get" and "set" XML values. (TODO - add synopsis).
 
-The **pp_config** script can be called from other script in order to create custom work flows.
+The **pp_config** script can be called from other scripts as well in order to create custom work flows.
 
 The env_timeseries.xml file
 ===========================
+
+The env_timeseries.xml file adheres to a different XML schema. The env_timeseries.xml file defines the rules and settings
+for the history time slice to variable time series parallel python conversion tool which is called by the
+**timeseries** batch submission script. 
+
+The basic env_timeseries.xml XML schema is defined as follows:
+(TODO - add a single stanza)
+
+You must edit the env_timeseries.xml file manually using a text editor (vi, emacs, etc...) and then validate
+the XML using xmllint as follows:
+
+    >xmllint --schema config_timeseries.xsd env_timeseries.xml
+
+(TODO - make sure config_timeseries.xsd is copied to the PP_CASE_PATH)
+
 
 
 The submission script wrappers
