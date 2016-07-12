@@ -15,13 +15,15 @@ Contents:
 
 `Setting up the python virtualenv using create_python_env <PPUG_create_python_env>`_
 
-`Setting up a post processing case files using create_postprocess <PPUG_create_postprocess>`_
+`Setting up the post processing case files using create_postprocess <PPUG_create_postprocess>`_
 
-`Configuring post processing settings in the caseroot (PP_CASE_PATH) <PPUG_pp_config>`_
+`Configuring the post processing case files <PPUG_pp_config>`_
 
 `Running post processing script to convert history time-slice data to variable time-series files <PPUG_running_timeseries>`_
 
 `Running post processing scripts to create climatology and average files <PPUG_running_averager>`_
+
+`Running post processing scripts to regrid atm and/or lnd climatology and average files <PPUG_running_regrid>`_
 
 `Running post processing scripts to create diagnostics plots <PPUG_running_diagnostics>`_
 
