@@ -1,8 +1,15 @@
-Customizing post processing settings using pp_config
-====================================================
+Customizing post processing settings
+====================================
 
 The PP_CASE_PATH created by the **create_postprocess** command contains all the necessary XML files
-and batch submission scripts to run the postprocessing tools. 
+and batch submission scripts and some helper scripts to run the post processing tools. 
+
+The env_*.xml files in the PP_CASE_PATH, with the exception of env_timeseries.xml, adhere to the following entry tag schema:
+
+    <entry id="ID" value="VALUE"/>
+
+where each ID and VALUE pairs are used to define environment variables used by the post process wrapper scripts and
+their calls to the underlying NCL, python and perl scripts. 
 
 The env_*.xml files include:
 
@@ -13,16 +20,38 @@ The env_*.xml files include:
 - env_diags_lnd.xml
 - env_diags_ocn.xml
 
-The env_*.xml files in the PP_CASE_PATH, with the exception of env_timeseries.xml, adhere to the following schema:
-
-    <entry id="ID" value="VALUE"/>
-
-where each ID and VALUE pairs are used to define environment variables used by the postprocess wrapper scripts and
-their calls to the underlying NCL, python and perl scripts. 
-
 Every ID in the env_diags_*.xml file is proceeded by either ATMDIAG_, ICEDIAG_, LNDDIAG_ or OCNDIAG_. This constraint 
 ensures unique ID and VALUE pairs associated with each component. 
 
+You can edit the env_*.xml files directly in a standard text editor (vi, emacs, etc...) and then validate the
+XML using the following command:
+
+    >xmllint --schema env_files.xsd env_diags_[atm, ice, lnd, ocn, postprocess].xml
+
+** OR **
+
+You can use the **pp_config** script to "get" and "set" XML values. (TODO - add synopsis).
+
+The **pp_config** script can be called from other script in order to create custom work flows.
+
+The env_timeseries.xml file
+===========================
 
 
-The submission script wrappers contain batch submission stanza settings for the specific machine 
+The submission script wrappers
+==============================
+
+The submission script wrappers contain batch submission stanza settings associated with a supported machine.
+The submissing script wrappers include:
+
+- timeseries
+- atm_averages
+- atm_regrid
+- atm_diagnostics
+- ice_averages
+- ice_diagnostics
+- lnd_averages
+- lnd_regrid
+- lnd_diagnostics
+- ocn_averages
+- ocn_diagnostics
