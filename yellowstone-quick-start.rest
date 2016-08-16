@@ -6,21 +6,28 @@ Yellowstone users may follow these steps to get started in using the CESM python
 1. set the environment variable POSTPROCESS_PATH to point to /glade/p/cesm/postprocessing in either your home .tcshrc
 or .bashrc file.
 ```
-setenv POSTPROCESS_PATH /glade/p/cesm/postprocessing
+setenv POSTPROCESS_PATH /glade/p/cesm/postprocessing (for csh and tcsh)
 - or -
-export POSTPROCESS_PATH=/glade/p/cesm/postprocessing
+export POSTPROCESS_PATH=/glade/p/cesm/postprocessing (for bash)
 ```
 
 2. activate the virtualenv
 ```
-source $POSTPROCESS_PATH/cesm-env2/bin/activate.csh
+source $POSTPROCESS_PATH/cesm-env2/bin/activate.csh (for csh and tcsh)
 - or - 
-. $POSTPROCESS_PATH/cesm-env2/bin/activate
+. $POSTPROCESS_PATH/cesm-env2/bin/activate (for bash)
 ```
 
-3. Run create_postprocess
+3. Run create_postprocess from anywhere
+```
+create_postprocess --help
+```
 
-4. deactivate
+4. deactivate virtualenv
+```
+deactivate
+```
+
 
 
 
