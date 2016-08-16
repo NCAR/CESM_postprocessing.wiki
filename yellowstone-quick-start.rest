@@ -1,8 +1,20 @@
 Yellowstone Quick-Start Guide
 -----------------------------
 
+Yellowstone users may follow these steps to get started in using the CESM python based post processing tools:
 
-## Updating your local postprocessing sandbox
+1. set the environment variable POSTPROCESS_PATH to point to /glade/p/cesm/postprocessing in either your home .tcshrc
+or .bashrc file.
+```
+setenv POSTPROCESS_PATH /glade/p/cesm/postprocessing
+- or -
+export POSPROCESS_PATH=/glade/p/cesm/postprocessing
+```
+
+
+
+
+Updating your local postprocessing sandbox
 The CESM post-processing code is still maintained in Subversion until we migrate all the 
 working group diagnostics packages to github. It's best to always use the
 latest trunk tag as that code has been tested. Here is the link to the 
