@@ -8,8 +8,19 @@ or .bashrc file.
 ```
 setenv POSTPROCESS_PATH /glade/p/cesm/postprocessing
 - or -
-export POSPROCESS_PATH=/glade/p/cesm/postprocessing
+export POSTPROCESS_PATH=/glade/p/cesm/postprocessing
 ```
+
+2. activate the virtualenv
+```
+source $POSTPROCESS_PATH/cesm-env2/bin/activate.csh
+- or - 
+. $POSTPROCESS_PATH/cesm-env2/bin/activate
+```
+
+3. Run create_postprocess
+
+4. deactivate
 
 
 
