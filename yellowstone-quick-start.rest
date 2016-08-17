@@ -12,9 +12,6 @@ For tcsh users, in your .tcshrc add the following lines:
 setenv POSTPROCESS_PATH /glade/p/cesm/postprocessing
 alias cesm_pp_activate 'source $POSTPROCESS_PATH/cesm-env2/bin/activate.csh'
 ```
--- or --
-
-
 For bash or ksh users, in your .profile add the following lines:
 ```
 export POSTPROCESS_PATH=/glade/p/cesm/postprocessing
