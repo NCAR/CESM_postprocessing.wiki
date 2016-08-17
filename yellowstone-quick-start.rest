@@ -6,21 +6,28 @@ Yellowstone users may follow these steps to get started in using the CESM python
 1. set up your shell environment with variable POSTPROCESS_PATH to point to /glade/p/cesm/postprocessing and an
 alias to activate the virtualenv before running create_postprocess.
 
+For tcsh users, in your .tcshrc add the following lines:
 ```
-setenv POSTPROCESS_PATH /glade/p/cesm/postprocessing (add to your .tcshrc file for csh and tcsh)
-alias 
+### CESM Postprocessing 
+setenv POSTPROCESS_PATH /glade/p/cesm/postprocessing
+alias cesm_pp_activate 'source $POSTPROCESS_PATH/cesm-env2/bin/activate.csh'
+```
+-- or --
 
-export POSTPROCESS_PATH=/glade/p/cesm/postprocessing (add to your .bashrc for bash)
+For bash or ksh users, in your .profile add the following lines:
+```
+export POSTPROCESS_PATH=/glade/p/cesm/postprocessing
+alias cesm_pp_activate='. $POSTPROCESS_PATH/cesm-env2/bin/activate.sh'
 ```
 
 2. activate the virtualenv
 ```
-source $POSTPROCESS_PATH/cesm-env2/bin/activate.csh (for csh and tcsh)
-- or - 
-. $POSTPROCESS_PATH/cesm-env2/bin/activate (for bash)
+cesm_pp_activate
 ```
+Note: when the virtualenv is activated, you prompt will be prefixed by [cesm-env2].
 
-3. Run create_postprocess from anywhere
+3. Run create_postprocess from anywhere to add the postprocessing directory and files in an existing
+CESM caseroot or create a stand-alone post processing caseroot.
 ```
 create_postprocess --help
 ```
@@ -29,6 +36,14 @@ create_postprocess --help
 ```
 deactivate
 ```
+
+5. cd to your post processing caseroot and modify the *.xml files to reflect your post processing configuration. 
+Use the pp_config tool in your caseroot to query and change the XMl settings to ensure the validity of any changes.
+```
+pp_config --help
+```
+
+These are the most common XML settings that you will need to adjust:
 
 
 
