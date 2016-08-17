@@ -18,11 +18,10 @@ export POSTPROCESS_PATH=/glade/p/cesm/postprocessing
 alias cesm_pp_activate='. $POSTPROCESS_PATH/cesm-env2/bin/activate.sh'
 ```
 
-2. Activate the virtualenv
+2. Activate the virtualenv. Note: when the virtualenv is activated, your command line prompt will be prefixed by [cesm-env2].
 ```
 cesm_pp_activate
 ```
-Note: when the virtualenv is activated, you prompt will be prefixed by [cesm-env2].
 
 3. Run create_postprocess from anywhere to add the postprocessing directory and files in an existing
 CESM caseroot or create a stand-alone post processing caseroot.
@@ -30,7 +29,7 @@ CESM caseroot or create a stand-alone post processing caseroot.
 create_postprocess --help
 ```
 
-4. Deactivate virtualenv. This is optional. 
+4. Deactivate virtualenv. This is optional. There should be no harm in leaving the virtualenv activated. 
 ```
 deactivate
 ```
