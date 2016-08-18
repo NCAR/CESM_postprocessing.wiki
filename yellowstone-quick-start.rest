@@ -35,13 +35,16 @@ deactivate
 ```
 
 5. ```cd``` to your post processing caseroot and modify the *.xml files to reflect your post processing configuration. 
-Use the pp_config tool in your caseroot to query and change the XMl settings to ensure the validity of any changes.
+Use the pp_config tool in your caseroot to query and change the XML settings to ensure the validity of any XML changes.
 ```
 pp_config --help
 ```
+Alternatively, if you edit an *.xml file directly, then you can validate it against an XML schema using the following command:
+```
+xmllint --schema env_file.xsd env_[filename].xml
+```
 
 
-These are the most common XML settings that you will need to adjust:
 
 
 
