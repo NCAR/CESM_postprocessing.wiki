@@ -14,6 +14,7 @@ alias cesm_pp_activate 'source $POSTPROCESS_PATH/cesm-env2/bin/activate.csh'
 ```
 For bash or ksh users, in your .profile add the following lines:
 ```
+### CESM Postprocessing 
 export POSTPROCESS_PATH=/glade/p/cesm/postprocessing
 alias cesm_pp_activate='. $POSTPROCESS_PATH/cesm-env2/bin/activate.sh'
 ```
