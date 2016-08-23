@@ -46,9 +46,7 @@ The basic env_timeseries.xml XML schema is defined as follows:
 You must edit the env_timeseries.xml file manually using a text editor (vi, emacs, etc...) and then validate
 the XML using xmllint as follows:
 
-    >xmllint --schema config_timeseries.xsd env_timeseries.xml
-
-(TODO - make sure config_timeseries.xsd is copied to the PP_CASE_PATH)
+    >xmllint --schema $POSTPROCESS_PATH/Config/config_timeseries.xsd env_timeseries.xml
 
 The submission script wrappers
 ==============================
@@ -58,7 +56,6 @@ The submission script wrappers contain batch submission stanza settings associat
 
 - timeseries
 - atm_averages
-- atm_regrid
 - atm_diagnostics
 - ice_averages
 - ice_diagnostics
