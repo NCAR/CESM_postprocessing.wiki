@@ -34,5 +34,5 @@ The mandatory option **-machine** is the name of a supported machine.
 
 Running the create_python_env command creates the **cesm-env2** Python virtualenv directory. The post processing scripts that are created by the **create_postprocess** command activate and deactivate the virtualenv as needed. The user is not required to modify their environment in order to run any of the post processing scripts. 
 
-As an alternative to setting up your own virtual environment, yellowstone users may choose to use the latest installation of the tagged trunk code by referring to the `Yellowstone Quick-Start Guide <https://github.com/NCAR/CESM_postprocessing/wiki/yellowstone-quick-start#yellowstone-quick-start-guide>`_.
+As an alternative to setting up your own virtual environment, yellowstone users may choose to use the latest installation of the tagged trunk code by referring to the `Yellowstone Quick Start Guide <https://github.com/NCAR/CESM_postprocessing/wiki/yellowstone-quick-start#yellowstone-quick-start-guide>`_.
 
