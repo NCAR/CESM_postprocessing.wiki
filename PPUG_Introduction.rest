@@ -6,9 +6,9 @@ by the NCAR CISL ASAP group and diagnostics plotting packages developed by the C
 a common framework that can be used to post process CESM data.
 
 The post processing tools included in this repository follow a modular design where each tool 
-performs a single function in the CESM post processing workflow. All CESM post processing modules assume the successful completion of the CESM case short term archive script and the subsequent adherence to the CESM paths and file naming conventions defined in `CESM Model File Naming Conventions <http://www.cesm.ucar.edu/models/cesm2.0/filename_conventions_cesm.html>`_. 
+performs a single function in the CESM post processing workflow. All CESM post processing tools assume the successful completion of the CESM case short term archive script and the subsequent adherence to the CESM paths and file naming conventions defined in `CESM Model File Naming Conventions <http://www.cesm.ucar.edu/models/cesm2.0/filename_conventions_cesm.html>`_. 
 
-The CESM post processing modules include:
+The CESM post processing tools include:
 
 $PP_CASE_ROOT/timeseries
   Convert model output history time slice data files to single variable time series files. Uses the env_timeseries.xml settings to define behavior. Use the queuing system submission command to submit. For example, on yellowstone using LSF, submit the timeseries script to the queue using command:
