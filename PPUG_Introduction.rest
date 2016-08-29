@@ -11,20 +11,23 @@ performs a single function in the CESM post processing workflow. All CESM post p
 The CESM post processing modules include:
 
 $PP_CASE_ROOT/timeseries
-  Convert model output history time slice data files to single variable time series files. Uses the env_timeseries.xml settings to define behavior. Use the queuing system submission command to submit. For example, on yellowstone using LSF submit the timeseries job using command 
-``bsub < ./timeseries``.
+  Convert model output history time slice data files to single variable time series files. Uses the env_timeseries.xml settings to define behavior. Use the queuing system submission command to submit. For example, on yellowstone using LSF, submit the timeseries script to the queue using command:
+``bsub < timeseries``
 
 $PP_CASE_ROOT/[comp]_averages
-  Compute the component averages and climatologies where comp is in [atm, ice, lnd, ocn]. Works with either history time slice or variable time series data. If using variable time series data, then the **timeseries** process must complete first. Uses the env_postprocess.xml and env_diags_[comp].xml settings to define behavior.
+  Compute the component averages and climatologies where comp is one of atm, ice, lnd, or ocn. Works with either history time slice or variable time series data. If using variable time series data, then the **timeseries** process must complete first. Uses the env_postprocess.xml and env_diags_[comp].xml settings to define behavior. To submit the script to compute the atmosphere averages and regridding, if necessary, on yellowstone use command:
+``bsub < atm_averages``
 
 $PP_CASE_ROOT/lnd_regrid
-  Regrid the land climatology files (optional). This step may be necessary when the model land grid is something other than lat-lon which is required by the land diagnostics plotting routines.
+  Regrid the land climatology files (optional). This step may be necessary when the model land grid is something other than lat-lon which is required by the land diagnostics plotting routines. Yellowstone submission command:
+``bsub < lnd_regrid``
 
 $PP_CASE_ROOT/[comp]_diagnostics
-  Run the diagnostics plotting routines in parallel. Uses the env_postprocess.xml and env_diags_[comp].xml to define behavior. Depends on the successful completion of the [comp]_averages script. 
+  Run the diagnostics plotting routines in parallel. Uses the env_postprocess.xml and env_diags_[comp].xml to define behavior. Depends on the successful completion of the [comp]_averages script. Yellowstone submission command for atmosphere diagnostics is:
+``bsub < atm_diagnostics``
 
 $PP_CASE_ROOT/copy_html
-   Copies html and plot files to a user specified web server. Uses the env_postprocess.xml to define behavior.
+   Copies html and plot files to a user specified web server. Uses the env_postprocess.xml settings to define behavior.
 
 
 
