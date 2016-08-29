@@ -9,7 +9,7 @@ The post processing tools included in this repository follow a modular design wh
 performs a single function in the CESM post processing workflow. The workflow options and 
 their corresponding functions are illustrated below with indentation indicating dependencies:
 
-::$CASEROOT/case.submit
+$CASEROOT/case.submit
   CESM model run script
 
 ::$CASEROOT/case.st_archive 
