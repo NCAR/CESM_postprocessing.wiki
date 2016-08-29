@@ -6,7 +6,7 @@ by the NCAR CISL ASAP group and diagnostics plotting packages developed by the C
 a common framework that can be used to post process CESM data.
 
 The post processing tools included in this repository follow a modular design where each tool 
-performs a single function in the CESM post processing workflow. All CESM post processing modules assume the successful completion of the CESM case short term archive script and the subsequent adherence to the CESM paths and file naming conventions defined in `CESM Model File Naming Conventions http://www.cesm.ucar.edu/models/cesm2.0/filename_conventions_cesm.html`_. 
+performs a single function in the CESM post processing workflow. All CESM post processing modules assume the successful completion of the CESM case short term archive script and the subsequent adherence to the CESM paths and file naming conventions defined in `CESM Model File Naming Conventions <http://www.cesm.ucar.edu/models/cesm2.0/filename_conventions_cesm.html>`_. 
 
 The CESM post processing modules include:
 
