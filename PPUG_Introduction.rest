@@ -11,7 +11,7 @@ performs a single function in the CESM post processing workflow. All CESM post p
 The CESM post processing modules include:
 
 $PP_CASE_ROOT/timeseries
-  Convert model output history time slice data files to single variable time series files. Uses the env_timeseries.xml settings to define behavior. Use the queuing system submission command to submit. For example on yellowstone using LSF,  ``bsub < ./timeseries``.
+  Convert model output history time slice data files to single variable time series files. Uses the env_timeseries.xml settings to define behavior. Use the queuing system submission command to submit. For example, on yellowstone using LSF submit the timeseries job using command ``>bsub < ./timeseries``.
 
 $PP_CASE_ROOT/[comp]_averages
   Compute the component averages and climatologies where comp is in [atm, ice, lnd, ocn]. Works with either history time slice or variable time series data. If using variable time series data, then the **timeseries** process must complete first. Uses the env_postprocess.xml and env_diags_[comp].xml settings to define behavior.
