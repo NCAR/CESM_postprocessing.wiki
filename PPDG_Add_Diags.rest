@@ -1,4 +1,5 @@
 AMWG Diagnostics – Developer Hints
+==================================
 
 C. Bardeen & J. Dowling
 July 25, 2016
@@ -17,19 +18,21 @@ We will tackle these in reverse order, since they build upon each other. Please 
 
 In these descriptions, we will use one of the diagnostics sets that we added, wset3 (WAWG set 3), as an example.
 
-5. Changing a plot in a diagnostic set
+Changing a plot in a diagnostic set
+-----------------------------------
 
 Each diagnostic set has one or more plotting routines that are called to generate each plot. Each plotting routine uses a set of environment variables set from the driver script to control how it operates. Typically each routine will be coded to perform differently when comparing with another model (COMPARE!=”OBS”) versus comparing to observations (COMPARE=”OBS”). To find out which script is being used for a plot, you can look in the python object for the diagnostic set. For wset 3, that is:
 
 diagnostics/diagnostics/atm/Plots/wset3.py
 
- If you look at the __init__ method, you will see the name(s) of the script(s) being set:
+If you look at the __init__ method, you will see the name(s) of the script(s) being set:
 
-    self.ncl_scripts = ['plot_waccm_vcycle.ncl']
+    ``self.ncl_scripts = ['plot_waccm_vcycle.ncl']``
 
 You will find this function in the atm_diag directory. Each plotting script is different, so you will have to study the script if you wish to change its behavior. If you change the number of plots it makes or the names of the plots it makes, then you will need to modify the python class and the html. Otherwise, you can change whatever you want about a plot by just changing the plotting script. 
 
-4. Changing the layout of an html page
+Changing the layout of an html page
+-----------------------------------
 
 If you want to change the text or the organization of the html page for a diagnostic set, there are two sets of files to examine: model-model and model-obs. For wset3, these are in:
 
@@ -45,21 +48,24 @@ diagnostics/diagnostics/atm/html
 
 The intent is to keep these identical and eventually remove the ones in atm_diag/html; however, those are currently the ones that are operational. 
 
-3. Adding a new field to an existing diagnostic set
+Adding a new field to an existing diagnostic set
+------------------------------------------------
 
 Typically each diagnostic set contains one type of plot, but if you want to add the same type of plot for another field, you will need to do 3 things:
 
-  1. Modify the plot script to add the extra variable that you want to plot. Each plot routine does this differently, but typically you will see a list of variables in the code and that list may be different for model-obs and model-model. It may be necessary select appropriate ranges, contour intervals, … in the plot script to get a meaningful plot.
+1. Modify the plot script to add the extra variable that you want to plot. Each plot routine does this differently, but typically you will see a list of variables in the code and that list may be different for model-obs and model-model. It may be necessary select appropriate ranges, contour intervals, … in the plot script to get a meaningful plot.
 
-  2. The python object for the diagnostic set (e.g. wset3.py) wants to have a list of all the plot names that will be generated. So you need to modify the __init__ method to add the name of the new plots associated with your new variable.
+2. The python object for the diagnostic set (e.g. wset3.py) wants to have a list of all the plot names that will be generated. So you need to modify the __init__ method to add the name of the new plots associated with your new variable.
 
-  3. You need to modify the html to add an HREF to your new plot(s). If your new variable will be in model-model and model-obs, then you need to modify both sets of html files.
+3. You need to modify the html to add an HREF to your new plot(s). If your new variable will be in model-model and model-obs, then you need to modify both sets of html files.
 
-2. Adding observational data to an existing diagnostic set
+Adding observational data to an existing diagnostic set
+-------------------------------------------------------
 
 Adding a new observational set is much like adding a new field, except there probably going to be many new fields added and you only need to worry about the model-obs side of the html. You also need to get your new data set added to the data repository. You will need to contact Cecile Hannay to see about doing that. Please look at the existing sets before you add one. Your data may already be there, and if you do need to add data, you should try to follow the style, units, and naming conventions found in the existing observational sets. This will make it easier for you to add other people’s data to your plots and for them to add your data to their plots. To debug your new data set, you can place the files in a directory and change the path to the observational data set in your env_diag_atm.xml file. If the data set uses other observational sets, you will need copy or link to the other data sets. At a minimum, you should plan to add a climatology file averaged for each month, each season, and annually.
 
-1. Adding a new diagnostic set
+Adding a new diagnostic set
+---------------------------
 
 Now for the hard one. It is everything you have already done and a little bit more. Rather than just modifying files from an existing diagnostic set, you will need to:
 
