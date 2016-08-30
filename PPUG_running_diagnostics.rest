@@ -47,6 +47,7 @@ pages listed above which contain more detailed documentation about the diagnosti
 
 Dependencies
 ~~~~~~~~~~~~
-| Running the diagnostics depends on the successful completion of the corresponding [comp]_averages script. 
-| CESM Working Group diagnostics NCL and plotting routines which are included in this package in $POSTPROCESS_PATH in directories atm_diag, ice_diag, lnd_diag, and ocn_diag. 
-| observation input data files
+Running the diagnostics depends on the following:
+- successful completion of the corresponding `[comp]_averages <PPUG_running_averager>`_ script. 
+- CESM Working Group diagnostics NCL and plotting routines which are included in this package in $POSTPROCESS_PATH in directories atm_diag, ice_diag, lnd_diag, and ocn_diag. 
+- observation input data files
