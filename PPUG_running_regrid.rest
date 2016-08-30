@@ -27,4 +27,4 @@ The land regridding NCL routines use the ESMF regridding library which is descri
 
 Dependencies
 ~~~~~~~~~~~~
-The land regridding script operates on the climatologies and averages files produced by the lnd_averages operation.
+The land regridding script depends on the successful generation of the climatologies and averages files produced by the `lnd_averages <PPUG_running_averager>`_ wrapper script.
