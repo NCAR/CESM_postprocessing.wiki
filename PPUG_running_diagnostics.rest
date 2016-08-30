@@ -4,5 +4,12 @@ Running post processing scripts to create diagnostics plots
 Synopsis
 ~~~~~~~~
 
+$PP_CASE_ROOT/[comp]_diagnostics
+  Run the diagnostics plotting routines in parallel. Uses the env_postprocess.xml and env_diags_[comp].xml to define behavior. Depends on the successful completion of the [comp]_averages script. The yellowstone submission commands are:
+| ``bsub < atm_diagnostics``
+| ``bsub < ice_diagnostics``
+| ``bsub < lnd_diagnostics``
+| ``bsub < ocn_diagnostics``
+
 Details
 ~~~~~~~
