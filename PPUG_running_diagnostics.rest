@@ -13,3 +13,9 @@ $PP_CASE_ROOT/[comp]_diagnostics
 
 Details
 ~~~~~~~
+
+Dependencies
+~~~~~~~~~~~~
+Averages
+WG diagnostics NCL and plotting routines (included in this project)
+observation input data files
