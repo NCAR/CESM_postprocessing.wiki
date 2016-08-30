@@ -33,4 +33,4 @@ Contents:
 
 `Debugging and Troubleshooting <PPUG_Debug>`_
 
-`Specific notes for different model component types <PPUG_Specific_Notes>`_
+`Specific notes for different model component <PPUG_Specific_Notes>`_
