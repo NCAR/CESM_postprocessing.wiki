@@ -15,7 +15,9 @@ $PP_CASE_ROOT/[comp]_diagnostics
 
 Details
 ~~~~~~~
-The [comp]_diagnostics bash wrapper script calls the [comp]_diags_generator.py python script in parallel to generate different diagnostics types and their associated plotting sets. The [comp]_diags_generator.py script parses the XML options defined in env_diags_[comp].xml to determine which plotting sets need to be created by calling the underlying associated NCL or plotting routines that correspond to a specific plot set. These NCL routines are the supported CESM Working Group diagnostics packages that have been slightly modified for inclusion in the CESM_postprocessing python framework. Only paths and environment variables have been modified with the underlying algorithms and plotting calls remaining untouched. 
+The [comp]_diagnostics bash wrapper script calls the [comp]_diags_generator.py python script in parallel to generate different diagnostics types and their associated plotting sets. The [comp]_diags_generator.py script parses the XML options defined in env_diags_[comp].xml to determine which plotting sets need to be created by calling the underlying associated NCL or plotting routines that correspond to a specific plot set. 
+
+The NCL routines are the supported CESM Working Group diagnostics packages that have been slightly modified for inclusion in the CESM_postprocessing python framework. Only paths and environment variables have been modified with the underlying algorithms and plotting calls remaining untouched. 
 
 The diagnostics types supported include:
 
@@ -40,9 +42,11 @@ Ocean - `OMWG Main Page <https://www2.cesm.ucar.edu/working-groups/omwg>`_
    Model vs. Control for ocean ecosystem (coming soon)
    Model Time series for ocean ecosystem (coming soon)
 
+Users unfamiliar with the various diagnostics settings as defined by the XML should reference the working group 
+pages listed above which contain more detailed documentation about the diagnostics types and plotting routines.
 
 Dependencies
 ~~~~~~~~~~~~
-| Averages
+| Running the diagnostics depends on the successful completion of the Averages
 | WG diagnostics NCL and plotting routines (included in this project)
 | observation input data files
