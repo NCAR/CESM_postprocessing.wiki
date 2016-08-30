@@ -26,4 +26,4 @@ After customizing the env_diags_[comp].xml file, you can submit the **[comp]_ave
 
 Dependencies
 ~~~~~~~~~~~~
-The XML settings for each component allow for input history slice files or single variable time series files for either the model or control averages. If single variable time series files are specified as the input, then the **timeseries<PPUG_running_timeseries>`_** generation needs to complete successfully. 
+The XML settings for each component allow for input history slice files or single variable time series files for either the model or control averages. If single variable time series files are specified as the input, then the `**timeseries<PPUG_running_timeseries>`_** generation needs to complete successfully. 
