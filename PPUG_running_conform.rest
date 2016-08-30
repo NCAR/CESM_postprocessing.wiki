@@ -11,4 +11,4 @@ Details
 
 Dependencies
 ~~~~~~~~~~~~
-Successful completion of the `single variable time series generation script <PP_running_timeseries>`_.
+Successful completion of the `single variable time series generation script <PPUG_running_timeseries>`_.
