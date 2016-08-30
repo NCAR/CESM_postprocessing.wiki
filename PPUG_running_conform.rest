@@ -11,3 +11,4 @@ Details
 
 Dependencies
 ~~~~~~~~~~~~
+Successful completion of the single variable time series generation script (`timeseries <PP>`_)
