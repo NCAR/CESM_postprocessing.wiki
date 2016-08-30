@@ -24,3 +24,7 @@ Different software may do one or the other or both of these steps.
 To create the weights file, you must have grid description files for your source and target grids. These files give the latitudes and longitudes of every grid point, along with the corners of the boundary of its surrounding cell. There are several ways to write these files, depending on the software you're using. 
 
 The land regridding NCL routines use the ESMF regridding library which is described `here <http://www.ncl.ucar.edu/Applications/ESMF.shtml>`_.
+
+Dependencies
+~~~~~~~~~~~~
+The land regridding script operates on the climatologies and averages files produced by the lnd_averages operation.
