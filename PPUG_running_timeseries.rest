@@ -5,7 +5,7 @@ Synopsis
 ~~~~~~~~
 
 $PP_CASE_ROOT/timeseries
-  Convert model output history time slice data files to single variable time series files. Uses the env_timeseries.xml settings to define behavior. Use the queuing system submission command to submit. For example, on yellowstone using LSF, submit the timeseries script to the queue using command:
+  Convert model output history time slice data files to single variable time series files. Uses the env_timeseries.xml settings to define behavior. The $PP_CASE_ROOT/logs/timeseries.log contains stderr and stdout output from the job once it has been submitted to the system queue. The submission command on yellowstone is:
 ``bsub < timeseries``
 
 
