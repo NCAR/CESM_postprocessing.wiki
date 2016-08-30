@@ -1,0 +1,12 @@
+
+
+Synopsis
+~~~~~~~~
+
+$PP_CASE_ROOT/lnd_regrid
+  Regrid the land climatology files (optional). This step may be necessary when the model land grid is something other than lat-lon which is required by the land diagnostics plotting routines. The regridding of the atmosphere averages is done in the atm_diagnostics script. Use yellowstone submission command:
+``bsub < lnd_regrid``
+
+Details
+~~~~~~~
+
