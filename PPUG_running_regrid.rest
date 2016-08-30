@@ -11,6 +11,8 @@ $PP_CASE_ROOT/lnd_regrid
 Details
 ~~~~~~~
 
+The following details were copied from `Climate and Cryosphere wiki <http://www.climate-cryosphere.org/wiki/index.php?title=Regridding>`_:
+
 In order to intercompare different models, they must be interpolated from the native grid on which they were calculated to a standard grid. This procedure is known as regridding or remapping.
 
 Fundamentally, regridding consists of two steps:
