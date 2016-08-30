@@ -1,2 +1,12 @@
 Copying diagnostics plots and web pages
 =======================================
+
+Synopsis
+~~~~~~~~
+$PP_CASE_PATH/copy_html
+   Copies all the diagnostics plots and html files generation after successfully running the `[comp]_diagnostics <PPUG_running_diagnostics>`_ scripts. Uses the env_postprocess.xml settings to define the remote web server, login, and path. It is recommended that the user setup `ssh-keys <http://www.cyberciti.biz/faq/how-to-set-up-ssh-keys-on-linux-unix/>`_ to the remote web server so copy_html script is not interrupted waiting for login credentials. This script does not run in parallel and so can be submitted from the login node.
+
+``./copy_html``
+
+Details
+~~~~~~~
