@@ -1,5 +1,5 @@
-Customizing post processing settings
-====================================
+Configuring the post processing case files
+==========================================
 
 The PP_CASE_PATH created by the **create_postprocess** command contains all the necessary XML files, batch submission scripts and some helper scripts to run the post processing tools. 
 
