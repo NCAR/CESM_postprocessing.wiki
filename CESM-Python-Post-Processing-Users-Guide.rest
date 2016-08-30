@@ -27,6 +27,8 @@ Contents:
 
 `Running post processing scripts to create diagnostics plots <PPUG_running_diagnostics>`_
 
+`Copying diagnostics plots and web pages <PPUG_copy_html>`_
+
 `Running post processing scripts to create CMOR compliant data files for CMIP6 <PPUG_running_conform>`_
 
 `Debugging and Troubleshooting <PPUG_Debug>`_
