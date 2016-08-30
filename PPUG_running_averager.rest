@@ -22,4 +22,8 @@ The climatologies generation adhere to the `CESM Model File Naming Conventions <
  
 Users may customize the behavior of the climatologies and averages generation by modifying the XML input values in the env_diags_[comp].xml. See `Configuring the post processing case files <PPUG_pp_config>`_ for details.
 
-After customizing the env_diags_[comp].xml file, you can submit the **[comp]_averages** bash wrapper script to the queue. The $PP_CASE_PATH/logs/[comp]_averages.log file contains stderr and stdout output from the job. Each **[comp]_averages** job is independent of any others and so can be submitted to the queue concurrently with the exception of the timeseries generation. The XML settings for each component allow for input history slice files or single variable time series files for either the model or control averages. If single variable time series files are specified as the input, then the timeseries generation needs to complete successfully. 
+After customizing the env_diags_[comp].xml file, you can submit the **[comp]_averages** bash wrapper script to the queue. The $PP_CASE_PATH/logs/[comp]_averages.log file contains stderr and stdout output from the job. Each **[comp]_averages** job is independent of any others and so can be submitted to the queue concurrently with the exception of the timeseries generation. 
+
+Dependencies
+~~~~~~~~~~~~
+The XML settings for each component allow for input history slice files or single variable time series files for either the model or control averages. If single variable time series files are specified as the input, then the timeseries generation needs to complete successfully. 
