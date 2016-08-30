@@ -23,7 +23,7 @@ Contents:
 
 `Running post processing scripts to create climatology and average files <PPUG_running_averager>`_
 
-`Running post processing scripts to regrid atm and/or lnd climatology and average files <PPUG_running_regrid>`_
+`Running post processing scripts to regrid land climatology and average files <PPUG_running_regrid>`_
 
 `Running post processing scripts to create diagnostics plots <PPUG_running_diagnostics>`_
 
