@@ -61,4 +61,4 @@ Each <comp_archive_spec> element contains one or more <file_extension> elements 
 <tseries_time_variant_variables>
   Includes one or more <variable> elements each with a single time variant variable name that needs to be included in every single variable time series output file. 
 
-After customizing the env_timeseries.xml file, 
+After customizing the env_timeseries.xml file, you can submit the **timeseries** bash wrapper script to the queue. The $PP_CASE_PATH/logs/timeseries.log file contains stderr and stdout output from the operation. 
