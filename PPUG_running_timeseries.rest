@@ -4,9 +4,9 @@ The timeseries generation relies on the adherence to the `CESM Model File Naming
  
 Users may customize the behavior of the pyReshaper by modifying the XML input values in the env_timeseries.xml file as follows:
 
+::
   <comp_archive_spec name="cam">
     <rootdir>atm</rootdir>
-
     <multi_instance>True</multi_instance>
 
     <files>
@@ -20,9 +20,7 @@ Users may customize the behavior of the pyReshaper by modifying the XML input va
 
     <tseries_time_variant_variables>
       <variable>ch4vmr</variable>
-
       <variable>co2vmr</variable>
-
       etc...
 
 Where each XML element and attribute corresponds to:
