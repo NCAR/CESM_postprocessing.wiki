@@ -4,8 +4,8 @@ Running post processing scripts to regrid land climatology and average files
 Synopsis
 ~~~~~~~~
 
-$PP_CASE_ROOT/lnd_regrid
-  Regrid the land climatology files (optional). This step may be necessary when the model land grid is something other than lat-lon which is required by the land diagnostics plotting routines. The regridding of the atmosphere averages is done in the atm_diagnostics scripts. The yellowstone submission command is:
+$PP_CASE_PATH/lnd_regrid
+  Regrid the land climatology files (optional). This step may be necessary when the model land grid is something other than lat-lon which is required by the land diagnostics plotting routines. The $PP_CASE_PATH/logs/lnd_regrid.log file contains the stderr and stdout from the job submission. The yellowstone submission command is:
 ``bsub < lnd_regrid``
 
 Details
@@ -31,4 +31,6 @@ Dependencies
 ~~~~~~~~~~~~
 The land regridding script depends on the successful generation of the climatologies and averages files produced by the `lnd_averages <PPUG_running_averager>`_ wrapper script. There are also required input data files. 
 
-TO-DO - are they included with this package? How do we tell users to retrieve these files?
+Special Note
+~~~~~~~~~~~~
+The regridding of the atmosphere averages is done in the atm_diagnostics scripts.
