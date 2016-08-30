@@ -16,6 +16,6 @@ Details
 
 Dependencies
 ~~~~~~~~~~~~
-Averages
-WG diagnostics NCL and plotting routines (included in this project)
-observation input data files
+| Averages
+| WG diagnostics NCL and plotting routines (included in this project)
+| observation input data files
