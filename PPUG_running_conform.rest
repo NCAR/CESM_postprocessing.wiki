@@ -1,0 +1,13 @@
+Running post processing scripts to create CMOR compliant data files for CMIP6
+=============================================================================
+
+(coming soon)
+
+Synopsis
+~~~~~~~~
+
+Details
+~~~~~~~
+
+Dependencies
+~~~~~~~~~~~~
