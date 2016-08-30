@@ -18,7 +18,7 @@ Details
 
 The **[comp]_averages** bash wrapper scripts call the corresponding **[comp]_avg_generator.py** python script in parallel which reads the env_diags_[comp].xml file, defines the necessary input specifier class option to the `pyAverager <http://github.com/NCAR/pyAverager>`_ tool, and calls the averager to generate climatologies and averages using either history time slice files or single variable time series files as input. 
 
-The climatologies generation relies on the adherence to the `CESM Model File Naming Conventions <http://www.cesm.ucar.edu/models/cesm2.0/filename_conventions_cesm.html>`_.
+The climatologies generation adhere to the `CESM Model File Naming Conventions <http://www.cesm.ucar.edu/models/cesm2.0/filename_conventions_cesm.html>`_.
  
 Users may customize the behavior of the climatologies and averages generation by modifying the XML input values in the env_diags_[comp].xml. See `Configuring the post processing case files <PPUG_pp_config>`_ for details.
 
