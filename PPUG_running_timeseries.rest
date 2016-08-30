@@ -17,7 +17,13 @@ Users may customize the behavior of the pyReshaper by modifying the XML input va
         <tseries_output_subdir>proc/tseries/monthly</tseries_output_subdir>
         <tseries_tper>monthly</tseries_tper>
         <tseries_filecat_years>10</tseries_filecat_years>
-      </file_extension>
+
+    <tseries_time_variant_variables>
+      <variable>ch4vmr</variable>
+
+      <variable>co2vmr</variable>
+
+      etc...
 
 Where each XML element and attribute corresponds to:
 
@@ -53,7 +59,7 @@ Each <comp_archive_spec> element contains one or more <file_extension> elements 
 <tseries_filecat_years>10</tseries_filecat_years>
   Number of years to be concatenated or "chunked" into a single variable time series file.
 
-
-
+<tseries_time_variant_variables>
+  Includes one or more <variable> elements each with a single time variant variable name that needs to be included in every single variable time series output file. 
 
 
