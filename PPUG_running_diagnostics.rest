@@ -1,0 +1,8 @@
+Running post processing scripts to create diagnostics plots
+===========================================================
+
+Synopsis
+~~~~~~~~
+
+Details
+~~~~~~~
