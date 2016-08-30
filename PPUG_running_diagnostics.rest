@@ -6,8 +6,8 @@ Note: The [comp] option corresponds to 'atm', 'ice', 'lnd' and 'ocn'.
 Synopsis
 ~~~~~~~~
 
-$PP_CASE_ROOT/[comp]_diagnostics
-  Run the diagnostics plotting routines in parallel. Uses the env_postprocess.xml and env_diags_[comp].xml to define behavior. Depends on the successful completion of the [comp]_averages script. The yellowstone submission commands are:
+$PP_CASE_PATH/[comp]_diagnostics
+  Run the diagnostics plotting routines in parallel. Uses the env_postprocess.xml and env_diags_[comp].xml to define behavior. The $PP_CASE_PATH/logs/[comp]_diagnostics.log contains the stderr and stdout from the job submission. Running the [comp]_diagnostics depends on the successful completion of the [comp]_averages script. The yellowstone submission commands are:
 | ``bsub < atm_diagnostics``
 | ``bsub < ice_diagnostics``
 | ``bsub < lnd_diagnostics``
