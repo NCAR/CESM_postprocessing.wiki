@@ -10,3 +10,9 @@ $PP_CASE_PATH/copy_html
 
 Details
 ~~~~~~~
+Each successful completion of the `[comp]_diagnostics <PPUG_running_diagnostics>`_ script will create a unique text file in the $PP_CASE_PATH/web_dirs of the form [comp]DIAG_WEBDIR*.[date]. This file contains a path string to a set of diagnostics plots and html files that need to be copied to a remote web server. The **copy_html** tool reads the files in $PP_CASE_PATH/web_dirs, copies the files specified in the path to the remote web server, and then updates the web_dirs file by appending a ":copied" string to the end of the path. Subsequent running of the **copy_html** tool will read the file and only copy files without the ":copied" string at the end of the path string.
+
+Dependencies
+~~~~~~~~~~~~
+The copy_html does not depend on any other scripts having successfully completed as it will exit if there are no files to be copied based on the content of the files in the $PP_CASE_PATH/web_dirs and the existence of the ":copied" string. The script will try to create the directories on the remote web server if permissions allow. Users copying files to the NCAR CGD web servers (http://webext.cgd.ucar.edu and http://webint.cgd.ucar.edu) should adhere to the directory and file naming conventions described `here <http://webext.cgd.ucar.edu/>`_.
+
