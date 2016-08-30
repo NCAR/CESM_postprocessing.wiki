@@ -9,8 +9,8 @@ $PP_CASE_ROOT/timeseries
 ``bsub < timeseries``
 
 
-Detail Description
-~~~~~~~~~~~~~~~~~~
+Details
+~~~~~~~
 
 The **timeseries** bash wrapper script calls the **cesm_tseries_generator.py** python script in parallel which reads the env_timeseries.xml file, defines the necessary input specifier class option to the `pyReshaper <http://github.com/NCAR/pyReshaper>`_ tool, and calls the reshaper to convert CESM history time slice output data into single variable time series files for specified components and history output streams.
 
