@@ -6,8 +6,8 @@ Note: The [comp] option corresponds to 'atm', 'ice', 'lnd' and 'ocn'.
 Synopsis
 ~~~~~~~~
 
-$PP_CASE_ROOT/[comp]_averages
-  Compute the component averages and climatologies where comp is one of atm, ice, lnd, or ocn. Works with either history time slice or variable time series data. If using variable time series data, then the **timeseries** process must complete first. Uses the env_postprocess.xml and env_diags_[comp].xml settings to define behavior. To submit the script to compute the averages on yellowstone use commands:
+$PP_CASE_PATH/[comp]_averages
+  Compute the component averages and climatologies where comp is one of atm, ice, lnd, or ocn. Works with either history time slice or variable time series data. If using variable time series data, then the **timeseries** process must complete first. Uses the env_postprocess.xml and env_diags_[comp].xml settings to define behavior. The $PP_CASE_PATH/logs/[comp]_averages.log contains the stderr and stdout from the job submission. To submit the script to compute the averages on yellowstone use commands:
 | ``bsub < atm_averages``
 | ``bsub < ice_averages``
 | ``bsub < lnd_averages``
