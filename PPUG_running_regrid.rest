@@ -1,4 +1,5 @@
-
+Running post processing scripts to regrid land climatology and average files
+============================================================================
 
 Synopsis
 ~~~~~~~~
@@ -9,4 +10,5 @@ $PP_CASE_ROOT/lnd_regrid
 
 Details
 ~~~~~~~
+
 
