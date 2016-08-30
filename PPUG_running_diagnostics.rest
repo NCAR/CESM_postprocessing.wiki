@@ -13,6 +13,8 @@ $PP_CASE_ROOT/[comp]_diagnostics
 
 Details
 ~~~~~~~
+The [comp]_diagnostics 
+
 
 Dependencies
 ~~~~~~~~~~~~
