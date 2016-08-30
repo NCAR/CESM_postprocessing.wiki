@@ -6,8 +6,10 @@ Users may customize the behavior of the pyReshaper by modifying the XML input va
 
   <comp_archive_spec name="cam">
     <rootdir>atm</rootdir>
-|   <multi_instance>True</multi_instance>
-|    <files>
+
+    <multi_instance>True</multi_instance>
+
+    <files>
       <file_extension suffix=".h0\.+">
         <subdir>hist</subdir>
         <tseries_create>TRUE</tseries_create>
