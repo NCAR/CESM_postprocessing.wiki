@@ -18,7 +18,7 @@ Fundamentally, regridding consists of two steps:
 
 1. Creation of an interpolation matrix (weights file), which gives the amount that each point on the source grid contributes to each point on the target grid. These weights will depend on the type of interpolation desired. ISMIP6 has standardized on First-order Conservative Remapping (Jones, P.W. 1999, Monthly Weather Review, 127, 2204-2210), which does a better job preserving fluxes (or other integrals) than, eg., bilinear interpolation.
 
-2. For each point on the target grid, sum the data values on the source grid multiplied by the corresponding weights. 
+  2. For each point on the target grid, sum the data values on the source grid multiplied by the corresponding weights. 
 The same weights file may be used for more than one input variable, provided all are defined on the same source grid.
 Different software may do one or the other or both of these steps.
 
