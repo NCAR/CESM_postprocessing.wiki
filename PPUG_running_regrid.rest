@@ -11,6 +11,8 @@ $PP_CASE_PATH/lnd_regrid
 Details
 ~~~~~~~
 
+It is necessary to run the lnd_regrid step anytime the input model grids do not match a lat-lon grid which is required by the diagnostics packages. This is because 
+
 The following details were copied from the `Climate and Cryosphere wiki <http://www.climate-cryosphere.org/wiki/index.php?title=Regridding>`_:
 
 In order to intercompare different models, they must be interpolated from the native grid on which they were calculated to a standard grid. This procedure is known as regridding or remapping.
@@ -25,12 +27,8 @@ Different software may do one or the other or both of these steps.
 
 To create the weights file, you must have grid description files for your source and target grids. These files give the latitudes and longitudes of every grid point, along with the corners of the boundary of its surrounding cell. There are several ways to write these files, depending on the software you're using. 
 
-The land regridding NCL routines use the ESMF regridding library which is described `here <http://www.ncl.ucar.edu/Applications/ESMF.shtml>`_.
+The land regridding NCL routines use the ESMF regridding library which is described `here <http://www.ncl.ucar.edu/Applications/ESMF.shtml>`_ to create the necessary regridding files.
 
 Dependencies
 ~~~~~~~~~~~~
-The land regridding script depends on the successful generation of the climatologies and averages files produced by the `lnd_averages <PPUG_running_averager>`_ wrapper script. There are also required input data files. 
-
-Special Note
-~~~~~~~~~~~~
-The regridding of the atmosphere averages is done in the atm_diagnostics scripts.
+The land regridding script depends on the successful generation of the climatologies and averages files produced by the `lnd_averages <PPUG_running_averager>`_ wrapper script. There are also required input data files.
