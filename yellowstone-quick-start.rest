@@ -3,8 +3,7 @@ Yellowstone Quick-Start Guide
 
 Yellowstone users may follow these steps to get started in using the CESM python based post processing tools:
 
-1. Set up your shell environment with variable POSTPROCESS_PATH to point to /glade/p/cesm/postprocessing and an
-alias to activate the virtualenv before running create_postprocess. This step only needs to be done once.
+1. Set up your shell environment with variable POSTPROCESS_PATH to point to /glade/p/cesm/postprocessing and an alias to activate the virtualenv before running create_postprocess. This step only needs to be done once.
 
 For tcsh users, in your .tcshrc add the following lines:
 ```
@@ -24,8 +23,7 @@ alias cesm_pp_activate='. $POSTPROCESS_PATH/cesm-env2/bin/activate'
 cesm_pp_activate
 ```
 
-3. Run create_postprocess from anywhere to add the postprocessing directory and files in an existing
-CESM caseroot or create a stand-alone post processing caseroot.
+3. Run create_postprocess from anywhere to add the postprocessing directory and files in an existing CESM caseroot or create a stand-alone post processing caseroot.
 ```
 create_postprocess --help
 ```
@@ -35,8 +33,7 @@ create_postprocess --help
 deactivate
 ```
 
-5. ```cd``` to your post processing caseroot and modify the *.xml files to reflect your post processing configuration. 
-Use the pp_config tool in your caseroot to query and change the XML settings to ensure the validity of any XML changes.
+5. ```cd``` to your post processing caseroot and modify the *.xml files to reflect your post processing configuration. Use the pp_config tool in your caseroot to query and change the XML settings to ensure the validity of any XML changes.
 ```
 pp_config --help
 ```
@@ -47,16 +44,14 @@ xmllint --schema env_file.xsd env_[filename].xml
 
 6. Set up your ssh keys to a remote web server so you can use the copy_html tool to automatically copy all html and plotting files to a remote web server without be prompted for a login/password.
 
-Edit the env_postprocess.xml file and set the XML variables GLOBAL_WEBHOST, GLOBAL_WEBLOGIN, and GLOBAL_REMOTE_WEBDIR. For CGD web hosts, please follow the conventions for GLOBAL_REMOTE_WEBDIR settings at:
+- Edit the env_postprocess.xml file and set the XML variables GLOBAL_WEBHOST, GLOBAL_WEBLOGIN, and GLOBAL_REMOTE_WEBDIR.   
+  For CGD web hosts, please follow the conventions for GLOBAL_REMOTE_WEBDIR settings at:
+  `CGD Project Directory Structure <http://webext.cgd.ucar.edu>`_
 
-`CGD Project Directory Structure <http://webext.cgd.ucar.edu>`_
+- Setup your ssh authentication keys on yellowstone by running this script in your home directory:
+  `mk_user_ssh_keys.sh <http://tools.cgd.ucar.edu/make_user_ssh_keys/index.html>`_
 
-Setup your ssh authentication keys on yellowstone by running this script in your home directory:
-
-`mk_user_ssh_keys.sh <http://tools.cgd.ucar.edu/make_user_ssh_keys/index.html>`_
-
-Run the copy_html utility from your PP_CASE_PATH:
-
+- Run the copy_html utility from your PP_CASE_PATH:
 ```
 ./copy_html
 ```
