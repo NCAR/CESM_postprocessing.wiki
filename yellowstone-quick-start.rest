@@ -42,18 +42,15 @@ Alternatively, if you edit an *.xml file directly, then you can validate it agai
 xmllint --schema env_file.xsd env_[filename].xml
 ```
 
-6. Set up your ssh keys to a remote web server so you can use the copy_html tool to automatically copy all html and plotting files to a remote web server without be prompted for a login/password.
+6. Set up your ssh keys to a remote web server so you can copy the plots and html files to a remote web server without be prompted for a login/password. CGD provides a helper script to setup the ssh keys for you called ```mk_user_ssh_keys.sh```. This script is not included with the post processing distribution so you will need to download it form the link below, copy it directly to your login account on yellowstone, and run it manually. 
 
-- Edit the env_postprocess.xml file and set the XML variables GLOBAL_WEBHOST, GLOBAL_WEBLOGIN, and GLOBAL_REMOTE_WEBDIR.   
-  For CGD web hosts, please follow the conventions for GLOBAL_REMOTE_WEBDIR settings at:
+`mk_user_ssh_keys.sh <http://tools.cgd.ucar.edu/make_user_ssh_keys/index.html>`_
 
-  `CGD Project Directory Structure <http://webext.cgd.ucar.edu>`_
+7. Edit the env_postprocess.xml file and set the XML variables GLOBAL_WEBHOST, GLOBAL_WEBLOGIN, and GLOBAL_REMOTE_WEBDIR.   For CGD web hosts, please follow the conventions for GLOBAL_REMOTE_WEBDIR settings at:
 
-- Setup your ssh authentication keys on yellowstone by running this script in your home directory:
+`CGD Project Directory Structure <http://webext.cgd.ucar.edu>`_
 
-  `mk_user_ssh_keys.sh <http://tools.cgd.ucar.edu/make_user_ssh_keys/index.html>`_
-
-- Run the copy_html utility from your PP_CASE_PATH:
+8. Run the copy_html utility from your PP_CASE_PATH:
 ```
 ./copy_html
 ```
