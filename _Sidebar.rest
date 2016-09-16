@@ -6,4 +6,4 @@
 
 `CESM Python Post Processing Developer's Guide <https://github.com/NCAR/CESM_postprocessing/wiki/CESM-Python-Post-Processing-Developers-Guide>`_
 
-`CESM Git Workflow <https://github.com/CESM-Development/cime/wiki/CIME-Git-Workflow>`_
+`CESM Python Post Processing Git Workflow <https://github.com/NCAR/CESM_postprocessing/wiki/CESM-Python-Post-Processing-Git-Workflow>`_
