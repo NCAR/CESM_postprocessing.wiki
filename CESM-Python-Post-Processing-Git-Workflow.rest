@@ -72,14 +72,14 @@ You can configure git to use this template automatically:
 - save the template to ~/.pp-commit-template.txt
 
 - onetime setup for all repos you use on this machine
-    ``git config --global commit.template $HOME/.pp-commit-template.txt``
+`$ git config --global commit.template $HOME/.pp-commit-template.txt`
 
 - per sandbox setup if you have different templates for different projects
-    ``cd /path/to/sandbox``
-    ``git config commit.template $HOME/.pp-commit-template.txt``
+`$ cd /path/to/sandbox`
+`$ git config commit.template $HOME/.pp-commit-template.txt`
 
 - configure the default editor
-    ``git config --global core.editor [editor of your choice: emacs, vi, vim, etc]``
+`$ git config --global core.editor [editor of your choice: emacs, vi, vim, etc]`
 
 Note that this template is only used when you type `git commit`. If you use `git commit -m` the template is ignored.
 
@@ -108,17 +108,19 @@ Git needs to be setup once per clone to use any NCAR/CESM_postprocessing specifi
 
 See also: Pro Git, section 1.6
 
-### Forking the NCAR/CESM_postprocessing GitHub repository (usually just one time)
+Forking the NCAR/CESM_postprocessing GitHub repository (usually just one time)
+-------------------------------------------------------------------------------
 
 Fork a copy on GitHub from the upstream repo by going to 
 
-https://github.com/NCAR/CESM_postprocessing
+`https://github.com/NCAR/CESM_postprocessing <https://github.com/NCAR/CESM_postprocessing>`_
 
 and clicking on the “Fork” button in the upper right corner of the repository’s main page. Choose your personal GitHub user account when creating a new fork.
 
 See also: Pro Git section 6.2
 
-### Creating a local CESM_postprocessing repository
+Creating a local CESM_postprocessing repository
+-----------------------------------------------
 
 Clone the remote fork to your local machine. The GitHub fork is your “origin” and the local repository is referred to as “local repo-name”.
 
@@ -130,7 +132,8 @@ If you don’t specify a local-repo-name on the command line then the default di
 
 See also: Pro Git, section 2.1
 
-### Create a branch in your local CESM_postprocessing repository
+Create a branch in your local CESM_postprocessing repository
+------------------------------------------------------------
 
 First, query your local and remote repo for available branches.
 
@@ -147,14 +150,17 @@ First, query your local and remote repo for available branches.
 `$ git branch --list --all`
 
 `* master`
-
   `remotes/origin/HEAD -> origin/master`
-
-  `remotes/origin/jedwards/mctupdate`
-
   `remotes/origin/master`
 
-**To create a branch locally:**
+**To see all remote connections:**
+
+`$ git remote -v`
+`origin	https://github.com/NCAR/CESM_postprocessing.git (fetch)`
+`origin	https://github.com/NCAR/CESM_postprocessing.git (push)`
+
+To create a branch locally:
+---------------------------
 
 All changes should be carried out on a branch. Changes include:
 * the addition of a new feature (subcomponent/feature) 
@@ -162,7 +168,8 @@ All changes should be carried out on a branch. Changes include:
 * documentation
 * new tests
 
-**To create a new branch from the master and check it out:**
+To create a new branch from the master and check it out:
+--------------------------------------------------------
 
 `$ git checkout master`
 
