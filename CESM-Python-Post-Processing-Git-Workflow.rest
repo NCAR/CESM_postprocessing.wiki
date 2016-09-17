@@ -5,8 +5,7 @@ This document describes the Git and GitHub workflow for developers of the CESM P
 
 **SPECIAL NOTE**
 
-The NCAR/CESM_postprocessing github repository requires the use of the git LFS interface to be able to
-work with large files. Please see the details for working with git LFS at 
+The NCAR/CESM_postprocessing github repository requires the use of the git LFS interface on the local machine to be able to work with large files. Please see the details for working with git LFS at 
 
 `https://git-lfs.github.com <https://git_lfs.github.com>`_. 
 
@@ -32,7 +31,7 @@ Figure 1 below graphically illustrates some of the transactions that take place 
 * origin - Personal fork of the upstream repository
 * local - The local repository on a particular machine
 	  
-![Figure 1](http://www.cesm.ucar.edu/models/cesm2.0/images/cime_git_workflow.png)
+![Figure 1] http://www.cesm.ucar.edu/models/cesm2.0/images/cime_git_workflow.png)
 Figure 1
 
 General Workflow
