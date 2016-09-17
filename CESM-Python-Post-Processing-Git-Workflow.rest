@@ -6,8 +6,11 @@ This document describes the Git and GitHub workflow for developers of the CESM P
 **SPECIAL NOTE**
 
 The NCAR/CESM_postprocessing github repository requires the use of the git LFS interface to be able to
-work with large files. Please see the details for working with git LFS at `git-lfs.github.com <https://git_lfs.github.com>`_. You will need to use the `git lfs` interface if you are checking in large (>50MB) files
-to a Github hosted repository. 
+work with large files. Please see the details for working with git LFS at 
+
+`https://git-lfs.github.com <https://git_lfs.github.com>`_. 
+
+You will need to use the `git lfs` interface if you are checking in large (>50MB) files to a Github hosted repository. 
 
 Once familiar with the basic concepts of git, these commands are available for quick reference.
 
@@ -35,8 +38,7 @@ Figure 1
 General Workflow
 ----------------
 
-Configure Git (one time)
-
+**Configure Git (one time)**
 
 Git needs to be configured once locally on each machine for each developer. The global configuration file is stored in $HOME/.gitconfig.
 
@@ -50,9 +52,7 @@ Git needs to be configured once locally on each machine for each developer. The 
 
 The “push.default simple” configuration ensures that only the currently checked out local branch will be pushed to the remote repository (i.e. your fork on GitHub). This setting is unnecessary for Git 2.0 or later, but it helps when using a slightly older version. If there is a problem with this setting, it may be because your version of Git is very out-of-date, and you need to find or acquire a new version on your system.
 
-All CESM_postprocessing commits are required to use the following commit template:
-
-***
+All NCAR/CESM_postprocessing commits are required to use the following commit template:
 
     [ 50 character, one line summary ]
 
@@ -67,8 +67,6 @@ All CESM_postprocessing commits are required to use the following commit templat
     User interface changes?: 
 
     Code review: 
-
-***
 
 You can configure git to use this template automatically:
 
