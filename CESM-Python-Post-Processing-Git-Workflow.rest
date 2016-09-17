@@ -61,25 +61,25 @@ All NCAR/CESM_postprocessing commits are required to use the following commit te
 
     Test suite: 
 
-    Fixes [NCAR/CESM_postprocessing Github issue #]
+    Fixes [Github issue #]:
 
-    User interface changes?: 
+    User interface changes: 
 
     Code review: 
 
 You can configure git to use this template automatically:
 
-    # save the template to ~/.pp-commit-template.txt
+- save the template to ~/.pp-commit-template.txt
 
-    # onetime setup for all repos you use on this machine
-    git config --global commit.template $HOME/.pp-commit-template.txt
+- onetime setup for all repos you use on this machine
+    ``git config --global commit.template $HOME/.pp-commit-template.txt``
 
-    # per sandbox setup if you have different templates for different projects
-    cd /path/to/sandbox
-    git config commit.template $HOME/.pp-commit-template.txt
+- per sandbox setup if you have different templates for different projects
+    ``cd /path/to/sandbox``
+    ``git config commit.template $HOME/.pp-commit-template.txt``
 
-    # configure the default editor
-    git config --global core.editor [editor of your choice: emacs, vi, vim, etc]
+- configure the default editor
+    ``git config --global core.editor [editor of your choice: emacs, vi, vim, etc]``
 
 Note that this template is only used when you type `git commit`. If you use `git commit -m` the template is ignored.
 
