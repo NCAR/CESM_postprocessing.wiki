@@ -6,8 +6,8 @@ This document describes the Git and GitHub workflow for developers of the CESM P
 **SPECIAL NOTE**
 
 The NCAR/CESM_postprocessing github repository requires the use of the git LFS interface to be able to
-work with large files. Please see the details for working with git LFS at `git-lfs.github.com <https://git_lfs.github.com`_. You will need to use the `git lfs` interface if you are checking in large (>50MB) files
-to a github hosted repository. 
+work with large files. Please see the details for working with git LFS at `git-lfs.github.com <https://git_lfs.github.com>`_. You will need to use the `git lfs` interface if you are checking in large (>50MB) files
+to a Github hosted repository. 
 
 Once familiar with the basic concepts of git, these commands are available for quick reference.
 
