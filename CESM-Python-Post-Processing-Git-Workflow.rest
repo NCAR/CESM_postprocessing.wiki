@@ -32,7 +32,7 @@ Figure 1 below graphically illustrates some of the transactions that take place 
 * origin - Personal fork of the upstream repository
 * local - The local repository on a particular machine
 	  
-![Figure 1] http://www.cesm.ucar.edu/models/cesm2.0/images/cime_git_workflow.png)
+.. _ImageLink: http://www.cesm.ucar.edu/models/cesm2.0/images/cime_git_workflow.png
 Figure 1
 
 General Workflow
