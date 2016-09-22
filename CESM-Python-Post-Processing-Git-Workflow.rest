@@ -79,6 +79,7 @@ You can configure git to use this template automatically:
 
 - per sandbox setup if you have different templates for different projects
 `$ cd /path/to/sandbox`
+
 `$ git config commit.template $HOME/.pp-commit-template.txt`
 
 - configure the default editor
