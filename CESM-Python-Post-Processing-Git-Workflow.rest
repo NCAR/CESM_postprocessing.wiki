@@ -66,6 +66,8 @@ All NCAR/CESM_postprocessing commits are required to use the following commit te
 
     User interface changes: 
 
+    Input data changes:
+
     Code review: 
 
 You can configure git to use this template automatically:
