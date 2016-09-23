@@ -6,7 +6,7 @@ lists the data sets required by each component's diagnostics code, location on d
 `CESM python based post processing required input data sets (PDF) <https://github.com/NCAR/CESM_postprocessing/files/490350/CESM_pp_sets.pdf>`_
 
 NCAR yellowstone users do not need to install any of these datasets in their local working directories. 
-The Machines/machine_postprocess.xml entries for yellowstone are already configured to point to the shared
+The machine_postprocess.xml entries for yellowstone are already configured to point to the shared
 input data directories on glade.
 
 Users on machines other than yellowstone will need to install these input data sets and update the machine_postprocess.xml
