@@ -1,4 +1,4 @@
-The CESM diagnostics codes require observational and mapping data sets that are not included in this repository. 
+The CESM diagnostics code scripts included in this repository require observational and mapping data sets that are **not** included in this repository. 
 
 Currently, these data sets reside on the NCAR glade storage disk and in NCAR-CGD hosted SVN repos. The PDF link below
 lists the data sets required by each component's diagnostics code, location on disk, and size in Gbytes.
