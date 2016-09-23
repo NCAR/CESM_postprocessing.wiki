@@ -11,3 +11,4 @@ input data directories on glade.
 
 Users on machines other than yellowstone will need to install these input data sets and update the machine_postprocess.xml
 entries as part of porting. Detailed instructions for porting to a new machine will be added to the wiki at a future date.
+Please see issue #32 for details.
