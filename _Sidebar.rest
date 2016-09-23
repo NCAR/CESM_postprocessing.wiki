@@ -7,3 +7,5 @@
 `CESM Python Post Processing Developer's Guide <https://github.com/NCAR/CESM_postprocessing/wiki/CESM-Python-Post-Processing-Developers-Guide>`_
 
 `CESM Python Post Processing Git Workflow <https://github.com/NCAR/CESM_postprocessing/wiki/CESM-Python-Post-Processing-Git-Workflow>`_
+
+`CESM Python Post Processing Required Input Data Sets <https://github.com/NCAR/CESM_postprocessing/wiki/CESM-Python-Post-Processing-Input>`_
