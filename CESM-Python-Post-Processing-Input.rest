@@ -3,7 +3,7 @@ The CESM diagnostics codes require observational and mapping data sets that are 
 Currently, these data sets reside on the NCAR glade storage disk and in NCAR-CGD hosted SVN repos. The PDF link below
 lists the data sets required by each component's diagnostics code, location on disk, and size in Gbytes.
 
-`CESM python based post processing required input data sets (PDF) <https://github.com/NCAR/CESM_postprocessing/files/490350/CESM_pp_sets.pdf`_
+`CESM python based post processing required input data sets (PDF) <https://github.com/NCAR/CESM_postprocessing/files/490350/CESM_pp_sets.pdf>`_
 
 NCAR yellowstone users do not need to install any of these datasets in their local working directories. 
 The Machines/machine_postprocess.xml entries for yellowstone are already configured to point to the shared
