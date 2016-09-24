@@ -1,7 +1,7 @@
 Introduction
 ============
 
-This document describes the Git and GitHub workflow for developers of the CESM Python Post Processing Workflow. As a basis for common understanding of the this git workflow, we recommend all developers start by reading, at a minimum, chapters 1-3 of the online [online Pro Git book](https://git-scm.com/book/en/v2). The first two sections of chapter 6 may also help you to get acquainted with GitHub.
+This document describes the Git and GitHub workflow for developers of the CESM Python Post Processing Workflow. As a basis for common understanding of this git workflow, we recommend all developers start by reading, at a minimum, chapters 1-3 of the online [online Pro Git book](https://git-scm.com/book/en/v2). The first two sections of chapter 6 may also help you to get acquainted with GitHub.
 
 **Important Note regarding netcdf files and Git Large File Storage**
 
