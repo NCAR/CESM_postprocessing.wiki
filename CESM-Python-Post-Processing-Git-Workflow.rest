@@ -17,7 +17,7 @@ On some systems, you may need to load a module. On yellowstone, the command is
 
 `$ module load git`
 
-Figure 1 below graphically illustrates some of the transactions that take place when interacting with local and remote repositories. Terms referenced in the figure are also referred to throughout this document as follows:
+Figure 1 below graphically illustrates some of the transactions that take place when interacting with local and remote repositories. NOTE - this figure refers to the CIME github repository but the concepts are the same. Terms referenced in the figure are also referred to throughout this document as follows:
 
 * upstream - NCAR/CESM_postprocessing github or remote repository
 * origin - Personal fork of the upstream repository
