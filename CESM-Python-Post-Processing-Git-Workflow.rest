@@ -211,7 +211,8 @@ from the command line:
 
 See also: Pro Git, section 2.6 and Pro Git, section 3.1
 
-### Make a change and then commit that change locally
+Make a change and then commit that change locally
+--------------------------------------------------
 
 Git has a working copy (what is on the file system) and a staging area (what is actually going to be committed). They are not the same.
 
@@ -265,7 +266,8 @@ Note: do not use git commit -m. Always allow git to open an editor and use the c
 
 Local tag naming conventions can be whatever is most helpful to your development workflow. Production release tagging should follow semantic versioning conventions. See Semantic Versioning 2.0.0 for details.
 
-### Determining what has changed using diff
+Determining what has changed using diff
+---------------------------------------
 
 There are 3 different types of “snapshot” in the local repo at any given moment:
 * the working copy
@@ -295,7 +297,8 @@ To see the differences between any 2 of the 3 states, use one of the following c
 
 See also: Pro Git, section 2.2
 
-### Updating your local repo with the latest changes
+Updating your local repo with the latest changes
+------------------------------------------------
 
 To update your local repo with the latest changes from the CESM development repo, you should add a remote on the command line.
 
@@ -317,7 +320,8 @@ It’s important to note that the git fetch command only pulls the data to your 
 
 See also: Pro Git section 2.5
 
-### Merge upstream changes into your local branch
+Merge upstream changes into your local branch
+---------------------------------------------
 
 Now that the local repo is updated with upstream information, you can merge those changes into a local branch.
 
@@ -325,7 +329,8 @@ Now that the local repo is updated with upstream information, you can merge thos
 
 See Pro Git section 3.2 or the “git help merge” command for details regarding managing merging conflicts. 
 
-### Push your branch back to the remote GitHub fork (“origin”)
+Push your branch back to the remote GitHub fork (“origin”)
+----------------------------------------------------------
 
 When you push a branch back to origin, it updates the branch in your GitHub repo with all the commits you’ve made since you last pushed or pulled that branch. (For a new branch, this means all the commits made locally since you created the branch.)
 
@@ -353,19 +358,22 @@ From the GitHub web site, directly after a git push origin command, there are nu
 
 See also: Pro Git section 6.2
 
-### To accept a pull request, merging changes into master
+To accept a pull request, merging changes into master
+-----------------------------------------------------
 
-#### Who should do this merge?
+Who should do this merge?
+*************************
 
 This merge can be done by either the assignee (reviewer) of the pull request or by the original developer. In the latter case, the developer should wait for an "ok" from the reviewer.
 
-#### How should this merge be done?
+How should this merge be done?
+******************************
 
-##### Option 1: From the github interface
+**Option 1: From the github interface**
 
 You can perform the merge from the github interface simply by clicking on the "Merge pull request" button. This works as long as there aren't any merge conflicts (in which case the button will not be available).
 
-##### Option 2: From the command line
+**Option 2: From the command line**
 
 You may want to perform the merge from the command line for a number of reasons:
 - You need to resolve conflicts
@@ -425,11 +433,13 @@ This can happen when you "lose a race" as integrator: Changes have been made on 
     git merge --no-ff GITUSER/[new-branch]
     git push upstream master
 
-#### What form should the merge commit message take?
+What form should the merge commit message take?
+***********************************************
 
 Merge commit messages should follow the same template as regular commits (given above). **Following this template is even more important for merge commits than for regular commits, because these will be the only commits visible with a summarized log ('git log --first-parent').** Thus, be sure to document what testing was done on this topic branch, along with a summary of changes being made with this merge. Note that, even if you have configured git so that it uses the commit template by default, it will not be used for merge commits (and of course would not be used when you do the merge via the web interface), so you will need to manually copy and paste the commit template into your log message, then edit it.
 
-### To create a new tag of master
+To create a new tag of master
+-----------------------------
 
 There are several ways to accomplish the main goal of creating a new CIME tag… but the prefered technique outlined below is recommended because it includes the most information in the repository itself (that is also visible on the website):
 
@@ -447,121 +457,16 @@ Push your new tag back to NCAR/CESM_postprocessing
 
 Update the plans page for the appropriate alpha tag [for consistency, copy / paste your commit log from (3) into the Note field]
 
-***
+Using git subtrees
+==================
 
-## Using git subtrees
+Managing Externals in NCAR/CESM_postprocessing using git subtrees
+-----------------------------------------------------------------
 
-### Managing Externals in NCAR/CESM_postprocessing using git subtrees
+There are currently a number of external repositories managed in NCAR/CESM_postprocessing as git subtrees. These include NCAR/PyAverager, NCAR/PyReshaper, and NCAR/ASAPPyTools. It will also soon include the NCAR/PyConform tool used to create CMOR-compliant output variable time series files. A subtree is part of the repository whereas a fork is a copy of the repository. When you fork off the NCAR/CESM_postprocessing repo, you automatically get copies of the subtrees managed under the NCAR/CESM_postprocessing repo. Updates to these existing subtrees should only be done by the repo admins. Additional information about subtrees can be found on-line and will not be included in this document at this time.
 
-There are currently a number of external repositories managed in NCAR/CESM_postprocessing as git subtrees. These include NCAR/PyAverager, NCAR/PyReshaper, and NCAR/ASAPPyTools. It will also soon include the NCAR/PyConform tool used to create CMOR-compliant output variable time series files. A subtree is part of the repository whereas a fork is a copy of the repository. When you fork off the NCAR/CESM_postprocessing repo, you automatically get copies of the subtrees managed under the NCAR/CESM_postprocessing repo. 
-
-NOTE - The CESM working group diagnostics packages have been
-This page is for integrators who will be bringing in code or changes to code from an external repository into NCAR/CESM_postprocessing or to contribute changes made in NCAR/CESM_postprocessing. back to the upstream external. There are two workflows related to creating the initial git subtree within CIME:  Inserting in a new external into CIME as a subtree, and replacing original CIME code with an external subtree. There are two workflows for working with an established git subtree:  merging in changes from an external into a CIME subtree, and pushing changes from a CIME subtree back to an external. Each workflow is outlined below followed by sections showing details for various workflow step types. Read the conditions at the top of each workflow to be sure to choose the correct one.
-
-### Some Terminology
-
-* external-subdir - refers to the place in the CIME tree where the external code resides (or will reside).
-* external_name - is a name you give to the external so that you can refer to the external repository. Note that external_name can be a branch name, a commit, or a tag name.
-* external_url - is the URL for the external repository.
-* external_commit - refers to a branch name (<external_url>/<branch_name>), a commit, or a tag name from the external repository.
-* external_branchname - refers to local branch created with git subtree split. In preparation for merging with an upstream repository.
-* external_mergebranch - refers to the branch on the external used for merging changes. Depending on the rules for the external, this may be master or an integration branch.
-
-### Merge changes from external into CIME subtree (typical workflow)
-
-This workflow may be used repeatedly anytime new work is to be moved from an external into a CIME subtree.
-Create and switch to a branch in which to conduct the work as described in General Workflow above.
-
-**Add external git repo to as a remote in your local repository copy:** 
-
-`$ git remote add -f <external_name> <external_url>`
- 
-**Merge  from external git repo to local CIME:**
-  
-`$ git subtree pull --squash --prefix=externals/<external_subdir> <external_name> <external_commit>`
-
-**Commit the change:**
- 
-`$ git commit`
-
-Test and submit a pull request as described in the General Workflow and tag the commit.
-
-### Push changes from a CIME subtree upstream to an external repo
-
-This workflow is to be used any time changes to a CIME subtree should be pushed to the upstream external repository. For example, consider a bug fix made in the CIME MCT code. This workflow would allow contributing that fix upstream to MCT. Note that this workflow should not be used for the case where the CIME subdirectory was not brought into CIME as a subtree. That workflow is beyond the scope of this document.
-
-**If necessary, add remote for updated external:**
-
-`$ git remote `
-
-**If your remote is not listed, add it with:**
- 
-`$ git remote add -f <external_name> <external_url>`
-
-**Push to the upstream external repository:**
- 
-`$ git subtree push --prefix externals/<external_subdir> <external_name> <external_mergebranch>`
-
-Follow other procedures for updating the external. These rules may differ depending on the particular external workflow.
-
-***
-
-## Advanced Topics
-
-### Insert new external subtree into CIME (one-time setup)
-
-This workflow should only be used if CIME decides to adopt code from a new external. The resulting subtree will be a new subdirectory within CIME. This will typically be done once to be followed by the 'Merge Changes' workflow below.
-
-Create and switch to a branch in which to conduct the work.
-
-**Add external git repo to as a remote in your local repository copy:**
-
-`$ git remote add -f --tags <external_name> <external_url>`
-
-**Add code from external git repo to CIME:**
- 
-`$ git subtree add --squash --prefix=externals/<external_subdir> <external_name> <external_commit>`
-
-**Commit the change:**
-
-`$ git commit`
-
-Test using stand-alone CIME driver tests. See the github CIME Development Guide wiki for details.
-
-Submit a pull request and tag the commit.
-
-### Replace original (unmodified) CIME code with external subtree (one-time setup)
-
-This workflow should only be used if CIME code is being replaced with code from an external. This will typically be done once to be followed by the **'Push changes'** workflow above although it may also be used to bring in major external changes (e.g., upgrade to PIO 2).
-
-**Verify that the external code in the CIME repository has not been modified since the initial commit:**
-
-`$ cd <external-subdir>`
-
-`$ git diff --name-only <tag_name>`
-
-If there are changes (non-blank output), follow the **'Merge changes from external into CIME subtree'** workflow below (unless the changes are deemed not necessary).
-
-Create and switch to a branch in which to conduct the work.
-
-**Add external git repo as a remote in your local repository copy:**
-
-`$ git remote add -f --tags <external_name> <external_url>`
-
-**Example:**
-
-`$ git remote add -f --tags MCTorigin https://github.com/MCSclimate/MCT`
-
-**Remove the code from your working copy:**
- 
-`$ git rm -r <external-subdir>`
-
-Do step **'Insert new external subtree'** above.
-
-
-***
-
-## FAQs
+FAQs
+====
 
 Many questions can be answered by using the following resources.
 
