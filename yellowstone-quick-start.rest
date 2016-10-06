@@ -42,15 +42,24 @@ Alternatively, if you edit an *.xml file directly, then you can validate it agai
 xmllint --schema env_file.xsd env_[filename].xml
 ```
 
-6. Set up your ssh keys to a remote web server so you can copy the plots and html files to a remote web server without be prompted for a login/password. CGD provides a helper script to setup the ssh keys for you called ```mk_user_ssh_keys.sh```. This script is not included with the post processing distribution so you will need to download it form the link below, copy it directly to your login account on yellowstone, and run it manually. 
+6. Submit the scripts to the batch system
+```
+bsub < [script_name]
+```
+Where script name is either timeseries, atm_averages, atm_diagnostics, ice_averages, ice_diagnostics, lnd_averages, lnd_regrid, lnd_diagnostics, ocn_averages, or ocn_diagnostics. You can submit multiple scripts concurrently but
+there are some dependencies that you need to be mindful of. For instance, the lnd_regrid script depends on the successful completion of the lnd_averages script. All the diagnostics scripts depend on successful completion of the averages scripts. If you run the timeseries script first and want to use those files as inputs to the averages scripts, then the timeseries script needs to complete successfully. 
+
+7. Check for successful completion of submission scripts by looking at the LSF email for the job and then checking each of the log files in the $PP_CASE_PATH/logs directory. 
+
+8. Set up your ssh keys to a remote web server so you can copy the plots and html files to a remote web server without be prompted for a login/password. CGD provides a helper script to setup the ssh keys for you called ```mk_user_ssh_keys.sh```. This script is not included with the post processing distribution so you will need to download it form the link below, copy it directly to your login account on yellowstone, and run it manually. 
 
 `mk_user_ssh_keys.sh <http://tools.cgd.ucar.edu/make_user_ssh_keys/index.html>`_
 
-7. Edit the env_postprocess.xml file and set the XML variables GLOBAL_WEBHOST, GLOBAL_WEBLOGIN, and GLOBAL_REMOTE_WEBDIR.   For CGD web hosts, please follow the conventions for GLOBAL_REMOTE_WEBDIR settings at:
+9. Edit the env_postprocess.xml file and set the XML variables GLOBAL_WEBHOST, GLOBAL_WEBLOGIN, and GLOBAL_REMOTE_WEBDIR.   For CGD web hosts, please follow the conventions for GLOBAL_REMOTE_WEBDIR settings at:
 
 `CGD Project Directory Structure <http://webext.cgd.ucar.edu>`_
 
-8. Run the copy_html utility from your PP_CASE_PATH:
+10. Run the copy_html utility from your PP_CASE_PATH:
 ```
 ./copy_html
 ```
