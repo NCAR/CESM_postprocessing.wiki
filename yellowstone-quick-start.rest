@@ -23,7 +23,7 @@ alias cesm_pp_activate='. $POSTPROCESS_PATH/cesm-env2/bin/activate'
 cesm_pp_activate
 ```
 
-3. Run create_postprocess from anywhere to add the postprocessing directory and files in an existing CESM caseroot or create a stand-alone post processing caseroot.
+3. Run create_postprocess from anywhere to add the postprocessing directory and files in an existing CESM caseroot or create a stand-alone post processing caseroot. Note - when specifying a postprocessing caseroot you need to specify a fully qualified path to the postprocessing caseroot.
 ```
 create_postprocess --help
 ```
