@@ -1,0 +1,8 @@
+Downloading the Code
+====================
+The code base is currently maintained in Github. You can clone the code repository into your local environment as follows:
+
+    git clone https://github.com/NCAR/CESM_postprocessing.git postprocessing
+
+The POSTPROCESS_PATH environment variable should point to the fully qualified path of the postprocessing sub-directory.
+
