@@ -4,5 +4,5 @@ The code base is currently maintained in Github. You can clone the code reposito
 
     git clone https://github.com/NCAR/CESM_postprocessing.git postprocessing
 
-The POSTPROCESS_PATH environment variable should point to the fully qualified path of the postprocessing sub-directory.
+The POSTPROCESS_PATH environment variable should be set to the fully qualified path of the postprocessing sub-directory.
 
