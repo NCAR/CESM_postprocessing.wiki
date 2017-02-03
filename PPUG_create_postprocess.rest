@@ -12,7 +12,8 @@ This step needs to be run for each unique CESM caseroot or CESM case DOUT_S_ROOT
 
 ::
 
-    usage: create_postprocess [-h] [-backtrace] [-debug DEBUG] -caseroot CASEROOT [-cesmtag CESMTAG]
+    usage: create_postprocess --caseroot CASEROOT [--h] [--backtrace] [--debug DEBUG]  
+                              [--cesmtag CESMTAG] [--project PROJECT_ACCOUNT_CODE]
 
     Read the necessary XML files from the post processing configuration system and
     translate them into bash scripts for batch submission of post processing tasks.
@@ -25,6 +26,8 @@ This step needs to be run for each unique CESM caseroot or CESM case DOUT_S_ROOT
                                                 2 = maximum. 0 is default
       -caseroot CASEROOT, --caseroot CASEROOT   fully quailfied path to case root directory
       -cesmtag CESMTAG, --cesmtag CESMTAG       CESM repository tag
+      -project PROJECT, --project PROJECT       Project account code for charging computer usage. 
+                                                Defaults to environment variable $PROJECT. 
 
 The **--caseroot** option is mandatory and must contain a fully qualified path location to an existing
 CESM caseroot or a new post processing caseroot which will be created.
