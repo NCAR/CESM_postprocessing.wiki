@@ -1,6 +1,6 @@
 `Home <https://github.com/NCAR/CESM_postprocessing/wiki>`_
 
-`Yellowstone Quick Start Guide <https://github.com/NCAR/CESM_postprocessing/wiki/yellowstone-quick-start#yellowstone-quick-start-guide>`_
+`Yellowstone/Cheyenne Quick Start Guide <https://github.com/NCAR/CESM_postprocessing/wiki/yellowstone-quick-start#yellowstone-quick-start-guide>`_
 
 `CESM Python Post Processing User's Guide <https://github.com/NCAR/CESM_postprocessing/wiki/CESM-Python-Post-Processing-Users-Guide>`_
 
