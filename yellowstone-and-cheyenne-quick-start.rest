@@ -1,5 +1,5 @@
-Yellowstone/Cheyenne Quick-Start Guide
---------------------------------------
+Yellowstone and Cheyenne Quick-Start Guide
+------------------------------------------
 
 Yellowstone/Cheyenne users may follow these steps to get started in using the CESM python based post processing tools:
 
