@@ -1,20 +1,30 @@
-Yellowstone Quick-Start Guide
------------------------------
+Yellowstone/Cheyenne Quick-Start Guide
+--------------------------------------
 
-Yellowstone users may follow these steps to get started in using the CESM python based post processing tools:
+Yellowstone/Cheyenne users may follow these steps to get started in using the CESM python based post processing tools:
 
-1. Set up your shell environment with variable POSTPROCESS_PATH to point to /glade/p/cesm/postprocessing and an alias to activate the virtualenv before running create_postprocess. This step only needs to be done once.
+1. Set up your shell environment with variable POSTPROCESS_PATH to point to the pre-installed virtualenv and an alias to activate the virtualenv before running create_postprocess. This step only needs to be done once.
 
 For tcsh users, in your .tcshrc add the following lines:
 ```
 ### CESM Postprocessing 
-setenv POSTPROCESS_PATH /glade/p/cesm/postprocessing
+set hn = `hostname`
+if ($hn =~ {cheyenne1,cheyenne2,cheyenne3,cheyenne4,cheyenne5,cheyenne6}) then
+    setenv POSTPROCESS_PATH /glade/p/cesm/postprocessing_ch
+    setenv PATH /glade/u/apps/contrib/virtualenv/12.0.7:$PATH
+else
+    setenv POSTPROCESS_PATH /glade/p/cesm/postprocessing
+    setenv PATH /glade/apps/contrib/virtualenv/12.0.7:$PATH
+endif
 alias cesm_pp_activate 'source $POSTPROCESS_PATH/cesm-env2/bin/activate.csh'
 ```
 For bash or ksh users, in your .profile add the following lines:
 ```
 ### CESM Postprocessing 
+### For yellowstone:
 export POSTPROCESS_PATH=/glade/p/cesm/postprocessing
+### For cheyenne:
+export POSTPROCESS_PATH=/glade/p/cesm/postprocessing_ch
 alias cesm_pp_activate='. $POSTPROCESS_PATH/cesm-env2/bin/activate'
 ```
 
@@ -52,7 +62,7 @@ there are some dependencies that you need to be mindful of. For instance, the ln
 
 7. Check for successful completion of submission scripts by looking at the LSF email for the job and then checking each of the log files in the $PP_CASE_PATH/logs directory. 
 
-8. Set up your ssh keys to a remote web server so you can copy the plots and html files to a remote web server without be prompted for a login/password. CGD provides a helper script to setup the ssh keys for you called ```mk_user_ssh_keys.sh```. This script is not included with the post processing distribution so you will need to download it from the link below, copy it directly to your login account on yellowstone, and run it manually. 
+8. Set up your ssh keys to a remote web server so you can copy the plots and html files to a remote web server without be prompted for a login/password. CGD provides a helper script to setup the ssh keys for you called ```mk_user_ssh_keys.sh```. This script is not included with the post processing distribution so you will need to download it from the link below, copy it directly to your login account on yellowstone or cheyenne, and run it manually. 
 
 `mk_user_ssh_keys.sh <http://tools.cgd.ucar.edu/make_user_ssh_keys/index.html>`_
 
