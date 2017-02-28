@@ -10,6 +10,20 @@ External Components included with the Distribution
 - Diagnostics packages from Atmosphere, Land, Sea-Ice, and Ocean working groups (NCAR CGD Subversion server)
 - python wrapper codes to call tools listed above (NCAR CGD Subversion server)
 
+Notes about vanilla python vs. anaconda python
+-----------------------------------------------
+This package is known to work with the vanilla python (>= v2.7.6)
+and the virtualenv. We have not been able to get it to successfully
+work with an anaconda install of python due to the requirements
+of the boot-strap packages listed below and their dependencies 
+on underlying compiled C, C++ and Fortran libraries. 
+
+We are trying to port the CESM post-processing tools to 
+an anaconda python (v2.7.11) on a small test cluster but
+finding that we still need to compile all the underlying dependency
+libraries to work with our particular infiniband switch software
+stack. 
+
 
 Required Standard Packages from the Python Community:
 -----------------------------------------------------
