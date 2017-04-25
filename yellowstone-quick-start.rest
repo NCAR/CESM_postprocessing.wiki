@@ -54,7 +54,8 @@ xmllint --schema env_file.xsd env_[filename].xml
 
 6. Submit the scripts to the batch system
 ```
-bsub < [script_name]
+bsub < [script_name]   (on yellowstone)
+qsub ./[script_name]   (on cheyenne)
 ```
 
 Where script name is either timeseries, atm_averages, atm_diagnostics, ice_averages, ice_diagnostics, lnd_averages, lnd_regrid, lnd_diagnostics, ocn_averages, or ocn_diagnostics. You can submit multiple scripts concurrently but
