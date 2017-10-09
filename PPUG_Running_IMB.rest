@@ -3,7 +3,7 @@ Running post processing scripts to create the ILAMB or IOMB diagnostics plots
 
 The International Land Model Benchmarking (ILAMB) project is a model-data inter-comparison and integration project designed to improve the performance of land models and, in parallel, improve the design of new measurement campaigns to reduce uncertainties associated with key land surface processes.
 
-The ILAMB package is developed and maintained by Nate Collier at `https://bitbucket.org/ncollier/ilamb/src <https://bitbucket.org/ncollier/ilamb/src>`_ with `documentation including tutorials <http://ilamb.ornl.gov/doc/>'. 
+The ILAMB package is developed and maintained by Nate Collier at `https://bitbucket.org/ncollier/ilamb/src <https://bitbucket.org/ncollier/ilamb/src>`_ with `documentation including tutorials <http://ilamb.ornl.gov/doc/>`_. 
 
 The ILAMB framework can be used for both land and ocean (IOMB) input data, including ocean biogeochemistry data.
 Consequently, for the integration into the CESM_postprocessing suite of tools, the python wrapper scripts and
