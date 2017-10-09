@@ -27,6 +27,8 @@ Contents:
 
 `Running post processing scripts to create diagnostics plots <PPUG_running_diagnostics>`_
 
+`Running post processing scripts to create the ILAMB or IOMB diagnostics plots <PPUG_Running_IMB>`_
+
 `Copying diagnostics plots and web pages <PPUG_copy_html>`_
 
 `Running post processing scripts to create CMOR compliant data files for CMIP6 <PPUG_running_conform>`_
