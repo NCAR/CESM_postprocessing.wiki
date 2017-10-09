@@ -36,3 +36,11 @@ Running the create_python_env command creates the **cesm-env2** Python virtualen
 
 As an alternative to setting up your own virtual environment, yellowstone users may choose to use the latest installation of the code by referring to the `Yellowstone Quick Start Guide <https://github.com/NCAR/CESM_postprocessing/wiki/yellowstone-quick-start#yellowstone-quick-start-guide>`_.
 
+To recreate the virtualenv after changes have been introduced to any of the python code, run the following commands:
+
+::
+
+    make clobber
+    make clobber-env
+    ./create_python_env -machine [supported-machine-name]
+
