@@ -2,7 +2,7 @@ The International Land Model Benchmarking (ILAMB) project is a model-data inter-
 
 The ILAMB package is developed and maintained by Nate Collier at [https://bitbucket.org/ncollier/ilamb/src](https://bitbucket.org/ncollier/ilamb/src) with [documentation including tutorials](http://ilamb.ornl.gov/doc/). 
 
-The ILAMB framework can now be used for both land and ocean (IOMB) input data, including ocean biogeochemistry data.
+The ILAMB framework can be used for both land and ocean (IOMB) input data, including ocean biogeochemistry data.
 Consequently, for the integration into the CESM_postprocessing suite of tools, the python wrapper scripts and
 XML definitions for the ILAMB framework is called **imb**. Running **create_postprocess** installs both 
 the land and ocean submission scripts and associated env_diags_[ilamb,iomb].xml files in the postprocessing
