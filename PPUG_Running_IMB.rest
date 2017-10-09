@@ -20,23 +20,34 @@ see the `ILAMB documentation and tutorials <http://ilamb.ornl.gov/doc/>`_ for de
 format of the *.cfg file. Running the ILAMB or IOMB package requires 3 steps:
 
 1. Edit the env_diags_[ilamb,iomb].xml and env_postprocess.xml files for your case settings
-2. Initialize the package:
+    1. env_postprocess.xml : DOUT_S_ROOT must be set.
 
-    bsub < ./[ilamb,iomb]_initialize
+2. Generate the batch submission script with user configurable options:
 
-3. Run the diagnostics
+```SH
+    # NOTE: this can be run on a log-in node.
+    ./[ilamb,iomb]_initialize
+```
 
+3. Submit and run the diagnostics:
+```SH
     bsub < ./[ilamb,iomb]_diagnostics
+```
 
 Details
 ~~~~~~~
 
-The **[ilamb,iomb]_initialize** bash wrapper script runs on one processors and does the following:
+create_postprocess creates additional env_diags xml files and batch submission scripts. Unlike the other CESM diagnostic packages, IMB needs additional command line options that are user configurable and not known when create_postprocess is run. Complete setup of the IMB run is accomplished via a two step process.
+
+1. Running create_postprocess creates [ilamb,iomb]_initialize and [ilamb,iomb]_diagnostics.tmpl.
+2. Running [ilamb,iomb]_initialize sets up the run. 
+
+The **[ilamb,iomb]_initialize** bash wrapper script runs on one processor and does the following:
 
 * calls the corresponding **imb_initialize.py** python script which reads the env_diags_[ilamb,iomb].xml file, 
 * copies the requested *.cfg file (see XML variable ILAMBDIAG_CONFIG_NAME and the ILAMB documentation for details regarding 
   the required *.cfg file format and inputs), 
-* create an [ilamb,iomb]_diagnostics.tmpl template file used by resubmission,
+* Expands the remaining unknown command line options in the [ilamb,iomb]_diagnostics.tmpl template file.
 * creates an [ilamb,iomb]_diagnostics bash wrapper script that calls the underlying ilamb-run command in parallel. 
 
 Users may customize the some of the behavior of the IMB package by modifying the XML input values in the env_diags_[ilamb,iomb].xml. See `Configuring the post processing case files <PPUG_pp_config>`_ for details.
