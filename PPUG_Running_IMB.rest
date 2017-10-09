@@ -31,10 +31,13 @@ format of the *.cfg file. Running the ILAMB or IOMB package requires 3 steps:
 Details
 ~~~~~~~
 
-The **[ilamb,iomb]_initialize** bash wrapper script runs on one processors and calls the corresponding **imb_initialize.py** python script which reads the env_diags_[ilamb,iomb].xml file, copies the requested
-*.cfg file (see XML variable ILAMBDIAG_CONFIG_NAME and the ILAMB documentation for details regarding
-the required *.cfg file format and inputs), a [ilamb,iomb]_diagnostics.tmpl template file used by resubmission,
-and a [ilamb,iomb]_diagnostics bash wrapper script that calls the underlying ilamb-run command in parallel. 
+The **[ilamb,iomb]_initialize** bash wrapper script runs on one processors and does the following:
+
+* calls the corresponding **imb_initialize.py** python script which reads the env_diags_[ilamb,iomb].xml file, 
+* copies the requested *.cfg file (see XML variable ILAMBDIAG_CONFIG_NAME and the ILAMB documentation for details regarding 
+  the required *.cfg file format and inputs), 
+* create an [ilamb,iomb]_diagnostics.tmpl template file used by resubmission,
+* creates an [ilamb,iomb]_diagnostics bash wrapper script that calls the underlying ilamb-run command in parallel. 
 
 Users may customize the some of the behavior of the IMB package by modifying the XML input values in the env_diags_[ilamb,iomb].xml. See `Configuring the post processing case files <PPUG_pp_config>`_ for details.
 
