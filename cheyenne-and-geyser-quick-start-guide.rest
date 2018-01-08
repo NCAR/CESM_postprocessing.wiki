@@ -1,30 +1,23 @@
-Yellowstone and Cheyenne Quick-Start Guide
+Cheyenne and geyser Quick-Start Guide
 ------------------------------------------
 
-Yellowstone/Cheyenne users may follow these steps to get started in using the CESM python based post processing tools:
+Cheyenne/geyser users may follow these steps to get started in using the CESM python based post processing tools:
 
-1. Set up your shell environment with variable POSTPROCESS_PATH to point to the pre-installed virtualenv and an alias to activate the virtualenv before running create_postprocess. This step only needs to be done once.
+1. Set up your shell environment with variables POSTPROCESS_PATH and POSTPROCESS_PATH_GEYSER to point to the pre-installed virtualenv's and an alias to activate the virtualenv on cheyenne before running create_postprocess. This step only needs to be done once.
 
 For tcsh users, in your .tcshrc add the following lines:
 ```
 ### CESM Postprocessing 
-set hn = `hostname`
-if ($hn =~ {cheyenne1,cheyenne2,cheyenne3,cheyenne4,cheyenne5,cheyenne6}) then
-    setenv POSTPROCESS_PATH /glade/p/cesm/postprocessing_ch
-    setenv PATH /glade/u/apps/contrib/virtualenv/12.0.7:$PATH
-else
-    setenv POSTPROCESS_PATH /glade/p/cesm/postprocessing
-    setenv PATH /glade/apps/contrib/virtualenv/12.0.7:$PATH
-endif
+setenv POSTPROCESS_PATH /glade/p/cesm/postprocessing_ch
+setenv POSTPROCESS_PATH_GEYSER /glade/p/cesm/postprocessing_geyser
+setenv PATH /glade/u/apps/contrib/virtualenv/12.0.7:glade/apps/contrib/virtualenv/12.0.7:$PATH
 alias cesm_pp_activate 'source $POSTPROCESS_PATH/cesm-env2/bin/activate.csh'
 ```
 For bash or ksh users, in your .profile add the following lines:
 ```
 ### CESM Postprocessing 
-### For yellowstone:
-export POSTPROCESS_PATH=/glade/p/cesm/postprocessing
-### For cheyenne:
 export POSTPROCESS_PATH=/glade/p/cesm/postprocessing_ch
+export POSTPROCESS_PATH_GEYSER=/glade/p/cesm/postprocessing_geyser
 alias cesm_pp_activate='. $POSTPROCESS_PATH/cesm-env2/bin/activate'
 ```
 
@@ -54,14 +47,14 @@ xmllint --schema env_file.xsd env_[filename].xml
 
 6. Submit the scripts to the batch system
 ```
-bsub < [script_name]   (on yellowstone)
 qsub ./[script_name]   (on cheyenne)
+sbatch ./[script_name]_geyser (submit on cheyenne or geyser to run on geyser)
 ```
 
 Where script name is either timeseries, atm_averages, atm_diagnostics, ice_averages, ice_diagnostics, lnd_averages, lnd_regrid, lnd_diagnostics, ocn_averages, or ocn_diagnostics. You can submit multiple scripts concurrently but
 there are some dependencies that you need to be mindful of. For instance, the lnd_regrid script depends on the successful completion of the lnd_averages script. All the diagnostics scripts depend on successful completion of the averages scripts. If you run the timeseries script first and want to use those files as inputs to the averages scripts, then the timeseries script needs to complete successfully.
 
-7. Check for successful completion of submission scripts by looking at the LSF email for the job and then checking each of the log files in the $PP_CASE_PATH/logs directory. 
+7. Check for successful completion of submission scripts by looking at the batch script output files in $PP_CASE_PATH and then checking each of the log files in the $PP_CASE_PATH/logs directory. 
 
 8. Set up your ssh keys to a remote server that has access to a web storage data partition (note: NCAR users you can not post directly to a web server like cesmweb.cgd.ucar.edu but you can post to burnt.cgd.ucar.edu) so you can copy the plots and html files to a remote server without being prompted for a login/password. CGD provides a helper script to setup the ssh keys for you called ```mk_user_ssh_keys.sh```. This script is not included with the post processing distribution so you will need to download it from the link below, copy it directly to your login account on yellowstone or cheyenne, and run it manually. 
 
