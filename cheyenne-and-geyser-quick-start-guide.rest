@@ -51,8 +51,10 @@ qsub ./[script_name]   (on cheyenne)
 sbatch ./[script_name]_geyser (submit on cheyenne or geyser to run on geyser)
 ```
 
-Where script name is either timeseries, atm_averages, atm_diagnostics, ice_averages, ice_diagnostics, lnd_averages, lnd_regrid, lnd_diagnostics, ocn_averages, or ocn_diagnostics. You can submit multiple scripts concurrently but
-there are some dependencies that you need to be mindful of. For instance, the lnd_regrid script depends on the successful completion of the lnd_averages script. All the diagnostics scripts depend on successful completion of the averages scripts. If you run the timeseries script first and want to use those files as inputs to the averages scripts, then the timeseries script needs to complete successfully.
+Where script name is either timeseries, atm_averages, atm_diagnostics, ice_averages, ice_diagnostics, lnd_averages, lnd_regrid, lnd_diagnostics, ocn_averages, ocn_diagnostics, ilamb_initialize, iomb_initialize, ilamb_diagnostics, iomb_diagnostics, iconform or xconform. 
+
+You can submit multiple scripts concurrently but
+there are some dependencies that you need to be mindful of. For instance, the lnd_regrid script depends on the successful completion of the lnd_averages script. All the diagnostics scripts, except ilamb_diagnostics and iomb_diagnostics, depend on successful completion of the averages scripts. If you run the timeseries script first and want to use those files as inputs to the averages scripts, then the timeseries script needs to complete successfully.
 
 7. Check for successful completion of submission scripts by looking at the batch script output files in $PP_CASE_PATH and then checking each of the log files in the $PP_CASE_PATH/logs directory. 
 
