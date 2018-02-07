@@ -1,6 +1,8 @@
 # General rules for determining processor counts, memory requirements and mpi task distribution across nodes
 
-## IMPORTANT NOTE 1/1/2018: geyser intra-node communication works correctly. CISL is still working on the Open MPI build to support inter-node communication. For now, only one node on geyser is allowed (-N 1).
+## Update 2018-2-7 geyser intra-node and inter-node communication works correctly. However, the inter-node
+communication is about 3x slower than intra-node. Consequently, the slurm batch scripts for geyser still
+only request a single node (N=1).
 
 All CESM postprocessing tools can be run either on cheyenne, on geyser directly or on geyser via cheyenne. 
 **create_postprocess** creates a set of submission scripts for cheyenne (PBS) and for geyser (SLURM) in 
