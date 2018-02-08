@@ -1,6 +1,6 @@
 For cheyenne build the virtualenv from master:
 
-> setenv POSTPROCESS_PATH 'full-path-to-root-of-postprocessing'
+> setenv POSTPROCESS_PATH [full-path-to-root-of-postprocessing_ch]
 
 > git clone https://github.com/NCAR/CESM_postprocessing.git postprocessing_ch
 
@@ -13,6 +13,8 @@ For cheyenne build the virtualenv from master:
 > ./create_python_env -machine cheyenne
 
 must also build on geyser:
+
+> setenv POSTPROCESS_PATH_GEYSER [full-path-to-root-of-postprocessing_geyser]
 
 > execgy
 
