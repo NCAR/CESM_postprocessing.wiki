@@ -1,5 +1,7 @@
 For cheyenne build the virtualenv from master:
 
+> setenv POSTPROCESS_PATH 'full-path-to-root-of-postprocessing'
+
 > git clone https://github.com/NCAR/CESM_postprocessing.git postprocessing_ch
 
 > cd postprocessing_ch
