@@ -2,6 +2,8 @@
 
 ## Update 2018-2-7 geyser intra-node and inter-node communication works correctly. 
 
+**At a Glance: If you are running out of memory, try reducing the number of tasks per node. **
+
 However, the inter-node
 communication is about 3x slower than intra-node. Consequently, the slurm batch scripts for geyser still
 only request a single node (N=1).
