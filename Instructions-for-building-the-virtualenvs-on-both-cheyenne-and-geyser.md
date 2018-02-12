@@ -14,9 +14,9 @@ For cheyenne build the virtualenv from master:
 
 must also build on geyser:
 
-> setenv POSTPROCESS_PATH_GEYSER [full-path-to-root-of-postprocessing_geyser]
-
 > execgy
+
+> setenv POSTPROCESS_PATH [full-path-to-root-of-postprocessing_geyser]
 
 > git clone https://github.com/NCAR/CESM_postprocessing.git postprocessing_geyser
 
