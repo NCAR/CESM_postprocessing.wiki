@@ -47,8 +47,8 @@ xmllint --schema env_file.xsd env_[filename].xml
 
 6. Submit the scripts to the batch system
 ```
-qsub ./[script_name]   (on cheyenne)
-sbatch ./[script_name]_geyser (submit on cheyenne or geyser to run on geyser)
+qsub ./[script_name]   (run on cheyenne)
+sbatch ./[script_name]_geyser (submit on cheyenne to run on geyser)
 ```
 
 Where script name is either timeseries, atm_averages, atm_diagnostics, ice_averages, ice_diagnostics, lnd_averages, lnd_regrid, lnd_diagnostics, ocn_averages, ocn_diagnostics, ilamb_initialize, iomb_initialize, ilamb_diagnostics, iomb_diagnostics, iconform or xconform. 
