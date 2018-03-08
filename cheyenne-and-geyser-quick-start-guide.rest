@@ -23,6 +23,7 @@ alias cesm_pp_activate='. $POSTPROCESS_PATH/cesm-env2/bin/activate'
 
 2. Activate the virtualenv. Note: when the virtualenv is activated, your command line prompt will be prefixed by [cesm-env2].
 ```
+module load python
 cesm_pp_activate
 ```
 
