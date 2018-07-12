@@ -10,7 +10,7 @@ For tcsh users, in your .tcshrc add the following lines:
 ### CESM Postprocessing 
 setenv POSTPROCESS_PATH /glade/p/cesm/postprocessing_ch
 setenv POSTPROCESS_PATH_GEYSER /glade/p/cesm/postprocessing_geyser
-setenv PATH /glade/u/apps/contrib/virtualenv/12.0.7:glade/apps/contrib/virtualenv/12.0.7:$PATH
+setenv PATH /glade/apps/contrib/virtualenv/12.0.7:$PATH
 alias cesm_pp_activate 'source $POSTPROCESS_PATH/cesm-env2/bin/activate.csh'
 ```
 For bash or ksh users, in your .profile add the following lines:
