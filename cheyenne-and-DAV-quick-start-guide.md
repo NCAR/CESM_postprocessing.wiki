@@ -28,8 +28,9 @@ cesm_pp_activate
 create_postprocess --help
 ```
 
-4. As of v0.4.0, batch submission scripts to the NCAR DAV cluster are available by specifying the *--add-dav* 
-command-line argument to create_postprocess with a *fully qualified path* to the DAV CESM postprocessing virtualenv.
+4. As of CESM_postprocessing v1.0.0, batch submission scripts to the NCAR DAV cluster are available 
+by specifying the *--add-dav* command-line argument to create_postprocess with a *fully qualified path* 
+to the DAV CESM postprocessing virtualenv.
 ```
 create_postprocess --caseroot [fully-qualified-path-to-caseroot] --add-dav /glade/p/cesm/postprocessing_dav
 ```
