@@ -66,11 +66,11 @@ there are some dependencies that you need to be mindful of. For instance, the ln
 
 10. Set up your ssh keys to a remote server that has access to a web storage data partition (note: NCAR users you can not post directly to a web server like cesmweb.cgd.ucar.edu but you can post to burnt.cgd.ucar.edu) so you can copy the plots and html files to a remote server without being prompted for a login/password. CGD provides a helper script to setup the ssh keys for you called ```mk_user_ssh_keys.sh```. This script is not included with the post processing distribution so you will need to download it from the link below, copy it directly to your login account on yellowstone or cheyenne, and run it manually. 
 
-`mk_user_ssh_keys.sh <http://tools.cgd.ucar.edu/make_user_ssh_keys/index.html>`_
+[mk_user_ssh_keys.sh](http://tools.cgd.ucar.edu/make_user_ssh_keys/index.html)
 
 11. Edit the env_postprocess.xml file and set the XML variables GLOBAL_WEBHOST, GLOBAL_WEBLOGIN, and GLOBAL_REMOTE_WEBDIR.   For CGD web hosts, please follow the conventions for GLOBAL_REMOTE_WEBDIR settings at:
 
-`CGD Project Directory Structure <http://webext.cgd.ucar.edu>`_
+[CGD Project Directory Structure](http://webext.cgd.ucar.edu>)
 
 12. Run the copy_html utility from your PP_CASE_PATH:
 ```
