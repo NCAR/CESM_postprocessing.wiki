@@ -8,13 +8,13 @@ NCAR Cheyenne/DAV users may follow these steps to get started in using the CESM 
 For tcsh users, in your .tcshrc add the following lines:
 ```
 ### CESM Postprocessing 
-setenv POSTPROCESS_PATH /glade/p/cesm/postprocessing_new
+setenv POSTPROCESS_PATH /glade/p/cesm/postprocessing
 alias cesm_pp_activate 'source $POSTPROCESS_PATH/cesm-env2/bin/activate.csh'
 ```
 For bash or ksh users, in your .profile add the following lines:
 ```
 ### CESM Postprocessing 
-export POSTPROCESS_PATH=/glade/p/cesm/postprocessing_new
+export POSTPROCESS_PATH=/glade/p/cesm/postprocessing
 alias cesm_pp_activate='. $POSTPROCESS_PATH/cesm-env2/bin/activate'
 ```
 
