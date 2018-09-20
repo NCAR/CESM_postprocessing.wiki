@@ -1,8 +1,8 @@
 `Home <https://github.com/NCAR/CESM_postprocessing/wiki>`_
 
-`Cheyenne and DAV Quick Start Guide (v0.4 and up) <https://github.com/NCAR/CESM_postprocessing/wiki/cheyenne-and-DAV-quick-start-guide>`_
+`Cheyenne and DAV Quick Start Guide (v1.y.z) <https://github.com/NCAR/CESM_postprocessing/wiki/cheyenne-and-DAV-quick-start-guide>`_
 
-`Cheyenne and Geyser Quick Start Guide (v0.3.z) <https://github.com/NCAR/CESM_postprocessing/wiki/cheyenne-and-geyser-quick-start-guide>`_
+`* NO LONGER SUPPORTED as of 9/20/18 * Cheyenne and Geyser Quick Start Guide (v0.3.z) <https://github.com/NCAR/CESM_postprocessing/wiki/cheyenne-and-geyser-quick-start-guide>`_
 
 `Processor-counts, load-balancing and memory management on Cheyenne and Geyser <https://github.com/NCAR/CESM_postprocessing/wiki/Processor-counts,-load-balancing-and-memory-management-on-Cheyenne-and-Geyser>`_
 
