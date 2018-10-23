@@ -6,6 +6,8 @@ External Components included with the Distribution
 --------------------------------------------------
 - pyReshaper (github)
 - pyAverager (gitbub)
+- pyConform (github)
+- ILAMB (bitbucket)
 - ASAPPyTools (github)
 - Diagnostics packages from Atmosphere, Land, Sea-Ice, and Ocean working groups (NCAR CGD Subversion server)
 - python wrapper codes to call tools listed above (NCAR CGD Subversion server)
