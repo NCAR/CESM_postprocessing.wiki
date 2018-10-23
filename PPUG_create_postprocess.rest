@@ -4,13 +4,12 @@ Setting up the CESM post processing case root using create_postprocess
 The second setup step in running the CESM post processing tools is to create a post processing
 case root either as a stand-alone case or as part of an existing CESM experiment caseroot.
 
-This step needs to be run for each unique CESM caseroot or CESM case DOUT_S_ROOT data archive. 
+This step needs to be run for each unique CESM caseroot or CESM case DOUT_S_ROOT data archive.:: 
 
     cd [POSTPROCESS_PATH]
 
     ./create_postprocess --help
 
-::
     [(NPL) ] [aliceb@cheyenne1:~]>create_postprocess --help
     usage: create_postprocess [-h] [-backtrace] [-debug DEBUG] -caseroot CASEROOT
                               [-cesmtag CESMTAG] [-project PROJECT]
