@@ -1,5 +1,5 @@
-Cheyenne and DAV Quick-Start Guide (v1.y.z)
---------------------------------------------------
+Cheyenne and DAV Quick-Start Guide
+----------------------------------
 
 NCAR Cheyenne/DAV users may follow these steps to get started in using the CESM python based post processing tools:
 
