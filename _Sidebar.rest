@@ -1,6 +1,6 @@
 `Home <https://github.com/NCAR/CESM_postprocessing/wiki>`_
 
-`Cheyenne and DAV Quick Start Guide (v1.y.z) <https://github.com/NCAR/CESM_postprocessing/wiki/cheyenne-and-DAV-quick-start-guide>`_
+`Cheyenne and DAV Quick Start Guide <https://github.com/NCAR/CESM_postprocessing/wiki/cheyenne-and-DAV-quick-start-guide>`_
 
 `* NO LONGER SUPPORTED as of 9/20/18 * Cheyenne and Geyser Quick Start Guide (v0.3.z) <https://github.com/NCAR/CESM_postprocessing/wiki/cheyenne-and-geyser-quick-start-guide>`_
 
